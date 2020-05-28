@@ -1,8 +1,11 @@
 To get started using this repo quickly using our latest Docker Image follow the instructions below. Other quickstart options for this repo include our [Google Colab Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) and a [GCP Deep Learning VM](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart). 
 
 ## 1. Install Docker and Nvidia-Docker
-- Docker: https://docs.docker.com/install/
-- Nvidia-Docker: https://github.com/NVIDIA/nvidia-docker
+
+Docker images come with all dependencies preinstalled, however Docker itself requires installation, and relies of nvidia driver installations in order to interact properly with local GPU resources. The requirements are: 
+- Nvidia Driver >= 440.44
+- Nvidia-Docker https://github.com/NVIDIA/nvidia-docker
+- Docker Engine - CE >= 19.03 https://docs.docker.com/install/
 
 ## 2. Pull Image
 The Ultralytics YOLOv5 dockerhub is https://hub.docker.com/repository/docker/ultralytics/yolov5. The most recent image available is always `ultralytics/yolov5:latest`. To pull this image:
