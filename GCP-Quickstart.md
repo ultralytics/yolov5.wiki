@@ -34,3 +34,13 @@ sudo mkswap /swapfile
 sudo swapon /swapfile
 free -h  # check memory
 ```
+
+Mount local SSD
+```bash
+lsblk
+sudo mkfs.ext4 -F /dev/nvme0n1
+sudo mkdir -p /mnt/disks/nvme0n1
+sudo mount /dev/nvme0n1 /mnt/disks/nvme0n1
+sudo chmod a+w /mnt/disks/nvme0n1
+cp -r coco /mnt/disks/nvme0n1
+```
