@@ -70,7 +70,7 @@ Run the training command below to train coco128.yaml for 5 epochs. You can train
 $ python train.py --img 640 --batch 16 --epochs 5 --data ./data/coco128.yaml --cfg ./models/yolov5s.yaml --weights ''
 ```
 
-For training command outputs and further details please see the training section of Google Colab [Notebook](https://colab.research.google.com/drive/16L8rP_pdXBohtJVlCkagKK3xJt5oSKlR#scrollTo=1NcFxRcFdJ_O&line=2&uniqifier=1).
+For training command outputs and further details please see the training section of Google Colab [Notebook](https://colab.research.google.com/drive/16L8rP_pdXBohtJVlCkagKK3xJt5oSKlR#scrollTo=VUOiNLtMP5aG).
 
 ### 5. Visualize
 
