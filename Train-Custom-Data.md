@@ -52,7 +52,7 @@ dataset/images/train2017/000000109622.jpg  # image
 dataset/labels/train2017/000000109622.txt  # label
 ```
 An example label file with 5 persons (all class `0`):  
-<img width="550" alt="Screen Shot 2020-04-01 at 11 44 26 AM" src="https://user-images.githubusercontent.com/26833433/78174482-307bb800-740e-11ea-8b09-840693671042.png">
+<img width="500" alt="Screen Shot 2020-04-01 at 11 44 26 AM" src="https://user-images.githubusercontent.com/26833433/78174482-307bb800-740e-11ea-8b09-840693671042.png">
 
 
 ### 3. Organize Directories
