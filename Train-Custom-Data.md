@@ -58,13 +58,62 @@ An example label file with 5 persons (all class `0`):
 ### 3. Organize Directories
 
 Organize your train and val images and labels according to the COCO example shown below. The dataset directory should be next to your `/yolov5` directory, with your dataset yaml file correctly pointing to the image directories, and labels placed in parallel folders.
+
 <img width="800" alt="Screen Shot 2020-04-01 at 11 44 26 AM" src="https://user-images.githubusercontent.com/26833433/83666389-bab4d980-a581-11ea-898b-b25471d37b83.jpg">
 
+### 4. Select a Model
 
+Select a model from the `./models` folder. Here we select [yolov5s.yaml](https://github.com/ultralytics/yolov5/blob/master/models/yolov5s.yaml), the smallest and fastest model available. See our README [table](https://github.com/ultralytics/yolov5#pretrained-checkpoints) for a full comparison of all models. Once you have selected a model, if you are not training COCO, **update** the `nc: 80` parameter in your yaml file to match the number of classes in your dataset from step **1.**
+```yaml
+# parameters
+nc: 80  # number of classes   <------------------  UPDATE to match your dataset
+depth_multiple: 0.33  # model depth multiple
+width_multiple: 0.50  # layer channel multiple
 
-### 4. Train
+# anchors
+anchors:
+  - [10,13, 16,30, 33,23]  # P3/8
+  - [30,61, 62,45, 59,119]  # P4/16
+  - [116,90, 156,198, 373,326]  # P5/32
 
-Run the training command below to train coco128.yaml for 5 epochs. You can train any model from scratch by passing `--cfg model.yaml --weights ''`, or train a model from a pretrained checkpoint by passing a corresponding weight file: `--cfg yolov5s.yaml --weights yolov5s.pt`.
+# yolov5 backbone
+backbone:
+  # [from, number, module, args]
+  [[-1, 1, Focus, [64, 3]],  # 1-P1/2
+   [-1, 1, Conv, [128, 3, 2]],  # 2-P2/4
+   [-1, 3, Bottleneck, [128]],
+   [-1, 1, Conv, [256, 3, 2]],  # 4-P3/8
+   [-1, 9, BottleneckCSP, [256, False]],
+   [-1, 1, Conv, [512, 3, 2]],  # 6-P4/16
+   [-1, 9, BottleneckCSP, [512, False]],
+   [-1, 1, Conv, [1024, 3, 2]], # 8-P5/32
+   [-1, 1, SPP, [1024, [5, 9, 13]]],
+   [-1, 12, BottleneckCSP, [1024, False]],  # 10
+  ]
+
+# yolov5 head
+head:
+  [[-1, 1, nn.Conv2d, [na * (nc + 5), 1, 1, 0]],  # 12 (P5/32-large)
+
+   [-2, 1, nn.Upsample, [None, 2, 'nearest']],
+   [[-1, 6], 1, Concat, [1]],  # cat backbone P4
+   [-1, 1, Conv, [512, 1, 1]],
+   [-1, 3, BottleneckCSP, [512, False]],
+   [-1, 1, nn.Conv2d, [na * (nc + 5), 1, 1, 0]],  # 16 (P4/16-medium)
+
+   [-2, 1, nn.Upsample, [None, 2, 'nearest']],
+   [[-1, 4], 1, Concat, [1]],  # cat backbone P3
+   [-1, 1, Conv, [256, 1, 1]],
+   [-1, 3, BottleneckCSP, [256, False]],
+   [-1, 1, nn.Conv2d, [na * (nc + 5), 1, 1, 0]],  # 21 (P3/8-small)
+
+   [[], 1, Detect, [nc, anchors]],  # Detect(P3, P4, P5)
+  ]
+```
+
+### 5. Train
+
+Run the training command below to train coco128.yaml for 5 epochs. You can train yolov5s from scratch by passing `--cfg yolov5s.yaml --weights ''`, or train from a pretrained checkpoint by passing a matching weights file: `--cfg yolov5s.yaml --weights yolov5s.pt`.
 ```bash
 # Train yolov5s on coco128 for 5 epochs
 $ python train.py --img 640 --batch 16 --epochs 5 --data ./data/coco128.yaml --cfg ./models/yolov5s.yaml --weights ''
@@ -72,7 +121,7 @@ $ python train.py --img 640 --batch 16 --epochs 5 --data ./data/coco128.yaml --c
 
 For training command outputs and further details please see the training section of Google Colab [Notebook](https://colab.research.google.com/drive/16L8rP_pdXBohtJVlCkagKK3xJt5oSKlR#scrollTo=VUOiNLtMP5aG).
 
-### 5. Visualize
+### 6. Visualize
 
 After training starts, view `train*.jpg` images to see training images, labels and augmentation effects. Note a mosaic dataloader is used for training (shown below), a new dataloading concept developed by Ultralytics and first featured in [YOLOv4](https://arxiv.org/abs/2004.10934). If your labels are not correct in these images then you have incorrectly labelled your data, and should revisit **2. Create Labels**.
 ![download](https://user-images.githubusercontent.com/26833433/83667642-90fcb200-a583-11ea-8fa3-338bbf7da194.jpeg)
