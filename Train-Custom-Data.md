@@ -39,7 +39,7 @@ names: ['person', 'bicycle', 'car', 'motorcycle', 'airplane', 'bus', 'train', 't
 
 ### 2. Create Labels
 
-After using a tool like [Labelbox](https://labelbox.com/) or [CVAT](https://github.com/opencv/cvat) to label your images, export your labels to **darknet format**, with and one `*.txt` file per image (if no objects in image, no `*.txt` file is required). The `*.txt` file specifications are:
+After using a tool like [Labelbox](https://labelbox.com/) or [CVAT](https://github.com/opencv/cvat) to label your images, export your labels to **darknet format**, with one `*.txt` file per image (if no objects in image, no `*.txt` file is required). The `*.txt` file specifications are:
 
 - One row per object
 - Each row is `class x_center y_center width height` format.
@@ -57,7 +57,7 @@ An example label file with 5 persons (all class `0`):
 
 ### 3. Organize Directories
 
-Organize your train and val images and labels according to the COCO example shown below. The dataset directory should be next to your `/yolov5` directory, with your dataset yaml file correctly pointing to the image directories, and labels placed in parallel folders.
+Organize your train and val images and labels according to the example below. Note `/coco128` should be **next to** the `/yolov5` directory. Make sure `coco128/labels` folder is next to `coco128/images` folder.
 
 <img width="800" alt="Screen Shot 2020-04-01 at 11 44 26 AM" src="https://user-images.githubusercontent.com/26833433/83666389-bab4d980-a581-11ea-898b-b25471d37b83.jpg">
 
@@ -113,13 +113,13 @@ head:
 
 ### 5. Train
 
-Run the training command below to train coco128.yaml for 5 epochs. You can train yolov5s from scratch by passing `--cfg yolov5s.yaml --weights ''`, or train from a pretrained checkpoint by passing a matching weights file: `--cfg yolov5s.yaml --weights yolov5s.pt`.
+Run the training command below to train `coco128.yaml` for 5 epochs. You can train yolov5s from scratch by passing `--cfg yolov5s.yaml --weights ''`, or train from a pretrained checkpoint by passing a matching weights file: `--cfg yolov5s.yaml --weights yolov5s.pt`.
 ```bash
 # Train yolov5s on coco128 for 5 epochs
 $ python train.py --img 640 --batch 16 --epochs 5 --data ./data/coco128.yaml --cfg ./models/yolov5s.yaml --weights ''
 ```
 
-For training command outputs and further details please see the training section of Google Colab [Notebook](https://colab.research.google.com/drive/16L8rP_pdXBohtJVlCkagKK3xJt5oSKlR#scrollTo=VUOiNLtMP5aG).
+For training command outputs and further details please see the training section of Google Colab Notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
 ### 6. Visualize
 
@@ -142,5 +142,5 @@ Training losses and performance metrics are saved to Tensorboard and also to a `
 To access an up-to-date working environment (with all dependencies including CUDA/CUDNN, Python and PyTorch preinstalled), consider a:
 
 - **GCP** Deep Learning VM with $300 free credit offer: See our [GCP Quickstart Guide](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart) 
-- **Google Colab Notebook** with 12 hours of free GPU time: [Google Colab Notebook](https://github.com/ultralytics/yolov5/blob/master/tutorial.ipynb)
+- **Google Colab Notebook** with 12 hours of free GPU time. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 - **Docker Image** from https://hub.docker.com/r/ultralytics/yolov5. See [Docker Quickstart Guide](https://github.com/ultralytics/yolov5/wiki/Docker-Quickstart) 
