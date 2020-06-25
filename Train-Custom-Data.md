@@ -76,7 +76,7 @@ anchors:
   - [30,61, 62,45, 59,119]  # P4/16
   - [116,90, 156,198, 373,326]  # P5/32
 
-# yolov5 backbone
+# YOLOv5 backbone
 backbone:
   # [from, number, module, args]
   [[-1, 1, Focus, [64, 3]],  # 1-P1/2
@@ -91,7 +91,7 @@ backbone:
    [-1, 12, BottleneckCSP, [1024, False]],  # 10
   ]
 
-# yolov5 head
+# YOLOv5 head
 head:
   [[-1, 1, nn.Conv2d, [na * (nc + 5), 1, 1, 0]],  # 12 (P5/32-large)
 
@@ -113,9 +113,9 @@ head:
 
 ### 5. Train
 
-Run the training command below to train `coco128.yaml` for 5 epochs. You can train yolov5s from scratch by passing `--cfg yolov5s.yaml --weights ''`, or train from a pretrained checkpoint by passing a matching weights file: `--cfg yolov5s.yaml --weights yolov5s.pt`.
+Run the training command below to train `coco128.yaml` for 5 epochs. You can train YOLOv5s from scratch by passing `--cfg yolov5s.yaml --weights ''`, or train from a pretrained checkpoint by passing a matching weights file: `--cfg yolov5s.yaml --weights yolov5s.pt`.
 ```bash
-# Train yolov5s on coco128 for 5 epochs
+# Train YOLOv5s on coco128 for 5 epochs
 $ python train.py --img 640 --batch 16 --epochs 5 --data ./data/coco128.yaml --cfg ./models/yolov5s.yaml --weights ''
 ```
 
@@ -132,7 +132,7 @@ After the first epoch is complete, view `test_batch0_gt.jpg` to see test batch 0
 And view `test_batch0_pred.jpg` to see test batch 0 predictions:
 ![download (2)](https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg)
 
-Training losses and performance metrics are saved to Tensorboard and also to a `results.txt` logfile. `results.txt` is plotted as `results.png` after training completes. Partially completed `results.txt` files can be plotted with `from utils.utils import plot_results; plot_results()`. Here we show yolov5s trained on coco128 to 100 epochs, starting from scratch (orange), and starting from pretrained `yolov5s.pt` weights (blue):
+Training losses and performance metrics are saved to Tensorboard and also to a `results.txt` logfile. `results.txt` is plotted as `results.png` after training completes. Partially completed `results.txt` files can be plotted with `from utils.utils import plot_results; plot_results()`. Here we show YOLOv5s trained on coco128 to 100 epochs, starting from scratch (orange), and starting from pretrained `yolov5s.pt` weights (blue):
 
 ![download](https://user-images.githubusercontent.com/26833433/83667810-d7eaa780-a583-11ea-8de8-5cca0673d076.png)
 
