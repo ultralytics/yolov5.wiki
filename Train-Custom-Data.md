@@ -10,7 +10,13 @@ python3 -c "from yolov5.utils.google_utils import gdrive_download; gdrive_downlo
 cd yolov5
 pip install -U -r requirements.txt
 ```
-
+## Fixes for issues with Windows install
+Having issues with installing under Windows? Try the following.
+```bash
+pip install torch==1.5.1+cpu torchvision==0.6.1+cpu -f https://download.pytorch.org/whl/torch_stable.html
+pip install "git+https://github.com/philferriere/cocoapi.git#egg=pycocotools&subdirectory=PythonAPI"
+pip install git+https://github.com/philferriere/cocoapi.git#subdirectory=PythonAPI
+```
 ## Train On Custom Data
 
 ### 1. Create Dataset.yaml
