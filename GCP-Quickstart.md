@@ -26,9 +26,9 @@ bash ./yolov5/data/get_coco2017.sh
 
 ## 4. Optional Extras
 
-Add 64GB of swap memory (to `--cache` large datasets).
+Add 32GB of swap memory (to `--cache` large datasets).
 ```bash
-sudo fallocate -l 64G /swapfile
+sudo fallocate -l 32G /swapfile
 sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
