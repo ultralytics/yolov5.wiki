@@ -8,24 +8,28 @@ Docker images come with all dependencies preinstalled, however Docker itself req
 - Docker Engine - CE >= 19.03 https://docs.docker.com/install/
 
 ## 2. Pull Image
-The Ultralytics YOLOv5 dockerhub is https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker). The most recent image available is always `ultralytics/yolov5:latest`. To pull this image:
+The Ultralytics YOLOv5 dockerhub is https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker). [Docker Autobuild](https://docs.docker.com/docker-hub/builds/) is used to automatically build images from the latest repository commits, so the `ultralytics/yolov5:latest` image hosted on the dockerhub **will always be in sync with the most recent repository commit**. To pull this image:
 ```bash
 sudo docker pull ultralytics/yolov5:latest
 ```
 
 ## 3. Run Container
-Run an interactive instance of this image (called a "container"):
+Run an interactive instance of this image (called a "container") using `-it`:
 ```bash
 sudo docker run --gpus all --ipc=host -it ultralytics/yolov5:latest
 ```
 
-## 4. Run Container with Local Directory Access
-To run a container with access to local files (like COCO training data in `/coco`) run:
+Run a container with **local file access** (like COCO training data in `/coco`) using `-v`:
 ```bash
 sudo docker run --gpus all --ipc=host -it -v "$(pwd)"/coco:/usr/src/coco ultralytics/yolov5:latest
 ```
 
-## 5. Run Commands
+Run a container with **GPU access** using `--gpus all`:
+```bash
+sudo docker run --gpus all --ipc=host --gpus all -it -v "$(pwd)"/coco:/usr/src/coco ultralytics/yolov5:latest
+```
+
+## 4. Run Commands
 Once the container is launched and you are inside it, you will have a terminal window in which you can run all regular bash commands, such as:
 - `ls .`
 - `ls ../coco`
