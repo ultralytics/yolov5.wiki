@@ -25,7 +25,7 @@ pip install git+https://github.com/philferriere/cocoapi.git#subdirectory=PythonA
 ```yaml
 # train and val datasets (image directory or *.txt file with image paths)
 train: ../coco128/images/train2017/
-val: ../coco128/images/train2017/
+val: ../coco128/images/val2017/
 
 # number of classes
 nc: 80
