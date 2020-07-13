@@ -37,4 +37,4 @@ Once the container is launched and you are inside it, you will have a terminal w
 - `python test.py`
 - `python detect.py`
 
-<img width="1015" alt="Screen Shot 2019-11-30 at 2 57 52 PM" src="https://user-images.githubusercontent.com/26833433/73386705-290c2700-4284-11ea-9d07-8389f8ad40c5.jpg">
+<img width="1015" src="https://user-images.githubusercontent.com/26833433/87348727-0c9a3900-c50a-11ea-8495-bfa0229aa5a9.png">
