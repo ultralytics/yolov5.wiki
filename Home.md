@@ -11,6 +11,7 @@ Welcome to the YOLOv5 wiki!
 
 ## Environments
 
-* [Google Colab Notebook](https://github.com/ultralytics/yolov5/blob/master/tutorial.ipynb)
+* [Google Colab Notebook](https://github.com/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+* [Kaggle Notebook](https://www.kaggle.com/ultralytics/yolov5)
 * [GCP Quickstart](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart)
-* [Docker Quickstart](https://github.com/ultralytics/yolov5/wiki/Docker-Quickstart)
+* [Docker Quickstart](https://github.com/ultralytics/yolov5/wiki/Docker-Quickstart) ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker)
