@@ -13,7 +13,7 @@ pip install -qr requirements.txt  # install dependencies
 
 ## Train On Custom Data
 
-### 1. Create Dataset.yaml
+### 1. Create dataset.yaml
 
 [data/coco128.yaml](https://github.com/ultralytics/yolov5/blob/master/data/coco128.yaml) is a small tutorial dataset composed of the first 128 images in [COCO](http://cocodataset.org/#home) train2017. These same 128 images are used for both training and validation in this example. `coco128.yaml` defines 1) a path to a directory of training images (or path to a *.txt file with a list of training images), 2) the same for our validation images, 3) the number of classes, 4) a list of class names:
 ```yaml
