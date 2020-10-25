@@ -125,13 +125,12 @@ head:
 
 Train a YOLOv5s model on COCO128 by specifying model yaml `--cfg yolo5s.yaml`, and data yaml `--data coco128.yaml`. Start training from pretrained `--weights yolov5s.pt` (recommended), or from randomly initialized `--weights ''` (not recommended). Pretrained weights are auto-downloaded from the [latest YOLOv5 release](https://github.com/ultralytics/yolov5/releases).
 
-**Training results are saved to `runs/exp0`** for the first experiment, then `runs/exp1`, `runs/exp2` etc. for subsequent experiments.
 ```bash
 # Train YOLOv5s on COCO128 for 5 epochs
 $ python train.py --img 640 --batch 16 --epochs 5 --data coco128.yaml --weights yolov5s.pt
 ```
 
-For training outputs and further details please see the Training section of our Google Colab Notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+**Training results are saved to `runs/exp0`** at first, then `runs/exp1`, `runs/exp2` etc. for subsequent 'experiments'. For training outputs and further details please see the Training section of our Google Colab Notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
 ### 6. Visualize
 
