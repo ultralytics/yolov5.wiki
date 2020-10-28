@@ -3,7 +3,7 @@ To get started using this repo quickly using our latest Docker Image follow the 
 ## 1. Install Docker and Nvidia-Docker
 
 Docker images come with all dependencies preinstalled, however Docker itself requires installation, and relies of nvidia driver installations in order to interact properly with local GPU resources. The requirements are: 
-- Nvidia Driver >= 440.44
+- Nvidia Driver >= 455.23
 - Nvidia-Docker https://github.com/NVIDIA/nvidia-docker
 - Docker Engine - CE >= 19.03 https://docs.docker.com/install/
 
