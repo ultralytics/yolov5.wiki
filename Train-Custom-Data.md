@@ -74,7 +74,7 @@ Select a pretrained model to start training from. Here we select [YOLOv5s](https
 
 ### 5. Train
 
-Train a YOLOv5s model on COCO128 by specifying dataset, batch-size, image size and either pretrained `--weights yolov5s.pt` (recommended), or from randomly initialized `--weights '' --cfg yolov5s.yaml` to train from scratch (not recommended). Pretrained weights are auto-downloaded from the [latest YOLOv5 release](https://github.com/ultralytics/yolov5/releases).
+Train a YOLOv5s model on COCO128 by specifying dataset, batch-size, image size and either pretrained `--weights yolov5s.pt` (recommended), or randomly initialized `--weights '' --cfg yolov5s.yaml` (not recommended). Pretrained weights are auto-downloaded from the [latest YOLOv5 release](https://github.com/ultralytics/yolov5/releases).
 
 ```bash
 # Train YOLOv5s on COCO128 for 5 epochs
