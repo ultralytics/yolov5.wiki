@@ -88,7 +88,7 @@ $ python train.py --img 640 --batch 16 --epochs 5 --data coco128.yaml --weights 
 
 ### Weights & Biases Logging (NEW)
 
-[Weights & Biases](https://www.wandb.com/) (W&B) is now integrated with YOLOv5 for real-time visualization and cloud logging of all training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration among teams. To enable W&B logging first install the `wandb` pip package, and then train normally. You will be guided through set up on first use.
+[Weights & Biases](https://www.wandb.com/) (W&B) is now integrated with YOLOv5 for real-time visualization and cloud logging of all training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration among team members. To enable W&B logging first install the `wandb` pip package, and then train normally. You will be guided through set up on first use.
 ```bash
 pip install wandb
 ```
