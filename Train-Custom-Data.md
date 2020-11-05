@@ -1,6 +1,6 @@
 This guide explains how to train your own **custom dataset** with YOLOv5.
 
-## Before You Start
+# Before You Start
 
 Clone this repo, download tutorial dataset, and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.6**.
 
@@ -83,16 +83,32 @@ $ python train.py --img 640 --batch 16 --epochs 5 --data coco128.yaml --weights 
 
 **Training results are saved to `runs/exp0`** at first, then `runs/exp1`, `runs/exp2` etc. for subsequent 'experiments'. For training outputs and further details please see the Training section of our Google Colab Notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
-### 6. Visualize
 
-View `runs/exp0/train*.jpg` images to see training images, labels and augmentation effects. A **Mosaic Dataloader** is used for training (shown below), a new concept developed by Ultralytics and first featured in [YOLOv4](https://arxiv.org/abs/2004.10934). If your labels appear incorrect in these images then you have incorrectly labelled your data, and should revisit step **2. Create Labels**.  
-<img src="https://user-images.githubusercontent.com/26833433/83667642-90fcb200-a583-11ea-8fa3-338bbf7da194.jpeg" width="800">
+## Visualize
 
-After the first epoch is complete, view `test_batch0_gt.jpg` to see test batch 0 `ground truth` labels:  
-<img src="https://user-images.githubusercontent.com/26833433/83667626-8c37fe00-a583-11ea-997b-0923fe59b29b.jpeg" width="800">
+### Weights & Biases Logging (NEW)
+
+[Weights & Biases](https://www.wandb.com/) (W&B) is integrated with YOLOv5 for real-time visualization and cloud logging of all training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration of your results.
+
+To enable W&B logging first install the `wandb` pip package, and then train normally.
+```bash
+pip install wandb
+```
+
+During training you will see live updates at [https://www.wandb.com/](https://www.wandb.com/), and you can create [Detailed Reports](https://wandb.ai/glenn-jocher/yolov5_tutorial/reports/YOLOv5-COCO128-Tutorial-Results--VmlldzozMDI5OTY) of your results using the W&B Reports tool.
+<img src="https://user-images.githubusercontent.com/26833433/98181326-3b964980-1f03-11eb-8bb3-bf2a085831fd.jpg" width="1000">
+
+
+### Local Logging
+
+All results are logged by default to the `runs/exp0` directory, with a new directory created for each new training as `runs/exp1`, `runs/exp2`, etc. View `train_batch*.jpg` to see training images, labels and augmentation effects. A **Mosaic Dataloader** is used for training (shown below), a new concept developed by Ultralytics and first featured in [YOLOv4](https://arxiv.org/abs/2004.10934). If your labels appear incorrect in these images then you have improperly labelled your data, and you should revisit step **2. Create Labels**.  
+<img src="https://user-images.githubusercontent.com/26833433/83667642-90fcb200-a583-11ea-8fa3-338bbf7da194.jpeg" width="750">
+
+After the first epoch is complete, view `test_batch0_gt.jpg` to see test batch 0 ground truth:  
+<img src="https://user-images.githubusercontent.com/26833433/83667626-8c37fe00-a583-11ea-997b-0923fe59b29b.jpeg" width="750">
 
 And view `test_batch0_pred.jpg` to see test batch 0 _predictions_:  
-<img src="https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg" width="800">
+<img src="https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg" width="750">
 
 Training losses and performance metrics are logged to Tensorboard and also to a `runs/exp0/results.txt` logfile. `results.txt` is plotted as `results.png` after training completes. Here we show YOLOv5s trained on COCO128 to 300 epochs, starting from scratch (blue), and from pretrained `yolov5s.pt` (orange).
 
