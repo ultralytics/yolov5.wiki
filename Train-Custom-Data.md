@@ -94,8 +94,7 @@ $ pip install wandb
 ```
 
 During training you will see live updates at [https://www.wandb.com/](https://www.wandb.com/), and you can create [Detailed Reports](https://wandb.ai/glenn-jocher/yolov5_tutorial/reports/YOLOv5-COCO128-Tutorial-Results--VmlldzozMDI5OTY) of your results using the W&B Reports tool.
-<img src="https://user-images.githubusercontent.com/26833433/98181326-3b964980-1f03-11eb-8bb3-bf2a085831fd.jpg" width="1000">
-
+<img src="https://user-images.githubusercontent.com/26833433/98184457-bd3da580-1f0a-11eb-8461-95d908a71893.jpg" width="1000">
 
 ### Local Logging
 
