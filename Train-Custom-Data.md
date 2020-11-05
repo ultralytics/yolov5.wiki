@@ -88,9 +88,7 @@ $ python train.py --img 640 --batch 16 --epochs 5 --data coco128.yaml --weights 
 
 ### Weights & Biases Logging (NEW)
 
-[Weights & Biases](https://www.wandb.com/) (W&B) is integrated with YOLOv5 for real-time visualization and cloud logging of all training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration of your results.
-
-To enable W&B logging first install the `wandb` pip package, and then train normally.
+[Weights & Biases](https://www.wandb.com/) (W&B) is now integrated with YOLOv5 for real-time visualization and cloud logging of all training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration among teams. To enable W&B logging first install the `wandb` pip package, and then train normally. You will be guided through set up on first use.
 ```bash
 pip install wandb
 ```
@@ -110,13 +108,14 @@ After the first epoch is complete, view `test_batch0_gt.jpg` to see test batch 0
 And view `test_batch0_pred.jpg` to see test batch 0 _predictions_:  
 <img src="https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg" width="750">
 
-Training losses and performance metrics are logged to Tensorboard and also to a `runs/exp0/results.txt` logfile. `results.txt` is plotted as `results.png` after training completes. Here we show YOLOv5s trained on COCO128 to 300 epochs, starting from scratch (blue), and from pretrained `yolov5s.pt` (orange).
+Training losses and performance metrics are also logged to Tensorboard and a custom `runs/exp0/results.txt` logfile. `results.txt` is plotted as `results.png` (below) after training completes. Here we show YOLOv5s trained on COCO128 to 300 epochs, starting from scratch (blue), and from pretrained `yolov5s.pt` (orange).
 
 ```python
 from utils.utils import plot_results 
 plot_results(save_dir='runs/exp0')
 ```
 <img src="https://user-images.githubusercontent.com/26833433/97808309-8182b180-1c66-11eb-8461-bffe1a79511d.png" width="800">
+
 
 ## Environments
 
