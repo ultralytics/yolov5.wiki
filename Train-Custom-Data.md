@@ -1,4 +1,4 @@
-This guide explains how to train your own **custom dataset** with YOLOv5.
+🚀  This guide explains how to train your own **custom dataset** with YOLOv5.
 
 # Before You Start
 
@@ -86,9 +86,9 @@ $ python train.py --img 640 --batch 16 --epochs 5 --data coco128.yaml --weights 
 
 ## Visualize
 
-### Weights & Biases Logging (NEW)
+### Weights & Biases Logging (🚀 NEW)
 
-[Weights & Biases](https://www.wandb.com/) (W&B) is now integrated with YOLOv5 for real-time visualization and cloud logging of all training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration among team members. To enable W&B logging first install the `wandb` pip package, and then train normally. You will be guided through a simple setup on first use.
+[Weights & Biases](https://www.wandb.com/) (W&B) is now integrated with YOLOv5 for real-time visualization and cloud logging of training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration among team members. To enable W&B logging first install the `wandb` pip package, and then train normally. You will be guided through a simple setup on first use 
 ```bash
 pip install wandb
 ```
