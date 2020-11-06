@@ -11,6 +11,7 @@ Welcome to the YOLOv5 wiki!
 * [Model Ensembling](https://github.com/ultralytics/yolov5/issues/318)
 * [Model Pruning/Sparsity](https://github.com/ultralytics/yolov5/issues/304)
 * [Hyperparameter Evolution](https://github.com/ultralytics/yolov5/issues/607)
+* [Transfer Learning with Frozen Layers](https://github.com/ultralytics/yolov5/issues/1314)
 * [TensorRT Deployment](https://github.com/wang-xinyu/tensorrtx)
 
 
