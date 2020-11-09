@@ -53,8 +53,8 @@ After using a tool like [Labelbox](https://labelbox.com/), [CVAT](https://github
 
 Each image's label file should be locatable by simply replacing `/images/*.jpg` with `/labels/*.txt` in its pathname. An example image and label pair would be:
 ```bash
-dataset/images/train2017/000000109622.jpg  # image
-dataset/labels/train2017/000000109622.txt  # label
+dataset/images/000000109622.jpg  # image
+dataset/labels/000000109622.txt  # label
 ```
 An example label file with 5 persons (all class `0`):  
 <img width="475" alt="Screen Shot 2020-04-01 at 11 44 26 AM" src="https://user-images.githubusercontent.com/26833433/78174482-307bb800-740e-11ea-8b09-840693671042.png">
