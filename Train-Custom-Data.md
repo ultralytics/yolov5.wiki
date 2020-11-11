@@ -6,7 +6,6 @@ Clone this repo, download tutorial dataset, and install [requirements.txt](https
 
 ```bash
 $ git clone https://github.com/ultralytics/yolov5  # clone repo
-$ curl -L -o tmp.zip https://github.com/ultralytics/yolov5/releases/download/v1.0/coco128.zip && unzip -q tmp.zip && rm tmp.zip  # download dataset
 $ cd yolov5
 $ pip install -r requirements.txt  # install dependencies
 ```
