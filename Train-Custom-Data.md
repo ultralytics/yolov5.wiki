@@ -80,7 +80,7 @@ Train a YOLOv5s model on COCO128 by specifying dataset, batch-size, image size a
 $ python train.py --img 640 --batch 16 --epochs 5 --data coco128.yaml --weights yolov5s.pt
 ```
 
-**Training results are saved to `runs/exp0`** at first, then `runs/exp1`, `runs/exp2` etc. for subsequent 'experiments'. For training outputs and further details please see the Training section of our Google Colab Notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+All training results are saved to `runs/train/` with incrementing run directories, i.e. `runs/train/exp0`, `runs/train/exp1` etc. For more details see the Training section of our Google Colab Notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
 
 ## Visualize
