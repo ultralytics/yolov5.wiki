@@ -1,26 +1,26 @@
 To get started using this repo quickly using a Google Cloud Platform (GCP) Deep Learning Virtual Machine (VM) follow the instructions below. New GCP users are eligible for a [$300 free credit offer](https://cloud.google.com/free/docs/gcp-free-tier#free-trial). Other quickstart options for this repo include our [Jupyter Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> and our Docker image at https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker).
 
 ## 1. Create VM
-Select a PyTorch >=1.5 image from the [GCP marketplace](https://console.cloud.google.com/marketplace/details/click-to-deploy-images/deeplearning), check 'install GPU driver automatically', and select a 250 GB SSD for sufficient I/O speed. **All dependencies are included** in the preinstalled [Anaconda distribution](https://docs.anaconda.com/anaconda/packages/pkg-docs/).
+Select a PyTorch >=1.6 image from the [GCP marketplace](https://console.cloud.google.com/marketplace/details/click-to-deploy-images/deeplearning), check 'install GPU driver automatically', and select a 300 GB SSD for sufficient I/O speed. **All dependencies are typically included** in the preinstalled [Anaconda distribution](https://docs.anaconda.com/anaconda/packages/pkg-docs/).
 
 <img width="912" alt="Screen Shot 2019-11-23 at 11 16 01 AM" src="https://user-images.githubusercontent.com/26833433/69485379-c198ad80-0de2-11ea-9a23-a581d4fa83a7.png">
 
 ## 2. Setup VM
 Clone repo:
 ```bash
-git clone https://github.com/ultralytics/yolov5
+$ git clone https://github.com/ultralytics/yolov3
+$ cd yolov3
 ```
 
-Download COCO dataset:
+Install dependencies:
 ```bash
-bash ./yolov5/data/get_coco2017.sh
+$ pip install -r requirements.txt
 ```
 
 ## 3. Start
-`cd yolov5` and:
-- **Train:**  `python train.py`
-- **Test:**  `python test.py`
-- **Detect:**  `python detect.py`
+- **Train:**  `$ python train.py`
+- **Test:**  `$ python test.py`
+- **Detect:**  `$ python detect.py`
 
 <img width="1015" alt="Screen Shot 2019-11-30 at 2 25 06 PM" src="https://user-images.githubusercontent.com/26833433/69906773-700d9700-137d-11ea-9a5f-b5c541b61930.png">
 
