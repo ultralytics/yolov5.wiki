@@ -8,7 +8,7 @@ Docker images come with all dependencies preinstalled, however Docker itself req
 - Docker Engine - CE >= 19.03 https://docs.docker.com/install/
 
 ## 2. Pull Image
-The Ultralytics YOLOv5 dockerhub is https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker). [Docker Autobuild](https://docs.docker.com/docker-hub/builds/) is used to automatically build images from the latest repository commits, so the `ultralytics/yolov5:latest` image hosted on the dockerhub **will always be in sync with the most recent repository commit**. To pull this image:
+The Ultralytics YOLOv5 DockerHub is https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker). [Docker Autobuild](https://docs.docker.com/docker-hub/builds/) is used to automatically build images from the latest repository commits, so the `ultralytics/yolov5:latest` image hosted on the DockerHub **will always be in sync with the most recent repository commit**. To pull this image:
 ```bash
 sudo docker pull ultralytics/yolov5:latest
 ```
