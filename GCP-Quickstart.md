@@ -8,8 +8,8 @@ Select a PyTorch >=1.6 image from the [GCP marketplace](https://console.cloud.go
 ## 2. Setup VM
 Clone repo:
 ```bash
-$ git clone https://github.com/ultralytics/yolov3
-$ cd yolov3
+$ git clone https://github.com/ultralytics/yolov5
+$ cd yolov5
 ```
 
 Install dependencies:
