@@ -1,9 +1,8 @@
-To get started using this repo quickly using a Google Cloud Platform (GCP) Deep Learning Virtual Machine (VM) follow the instructions below. New GCP users are eligible for a [$300 free credit offer](https://cloud.google.com/free/docs/gcp-free-tier#free-trial). Other quickstart options for this repo include our [Jupyter Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> and our Docker image at https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker).
+This quickstart guide helps new users run YOLOv5 🚀 on a Google Cloud Platform (GCP) Deep Learning Virtual Machine (VM) ⭐. New GCP users are eligible for a [$300 free credit offer](https://cloud.google.com/free/docs/gcp-free-tier#free-trial). Other quickstart options for this repo include our [Jupyter Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> and our Docker image at https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker).
 
 ## 1. Create VM
-Select a PyTorch >=1.7 image from the [GCP marketplace](https://console.cloud.google.com/marketplace/details/click-to-deploy-images/deeplearning), check 'install GPU driver automatically', and select a 300 GB SSD for sufficient I/O speed. **All dependencies are typically included** in the preinstalled [Anaconda distribution](https://docs.anaconda.com/anaconda/packages/pkg-docs/).
-
-<img width="912" alt="Screen Shot 2019-11-23 at 11 16 01 AM" src="https://user-images.githubusercontent.com/26833433/69485379-c198ad80-0de2-11ea-9a23-a581d4fa83a7.png">
+Select a **Deep Learning VM** from the [GCP marketplace](https://console.cloud.google.com/marketplace/details/click-to-deploy-images/deeplearning), select an **n1-standard-8** instance (with 8 vCPUs and 30 GB memory), add a GPU of your choice, check 'Install NVIDIA GPU driver automatically on first startup?', and select a 300 GB SSD Persistent Disk for sufficient I/O speed, then click 'Deploy'. **All dependencies are included** in the preinstalled [Anaconda](https://docs.anaconda.com/anaconda/packages/pkg-docs/) Python environment.
+<img width="1000" alt="GCP Marketplace" src="https://user-images.githubusercontent.com/26833433/105811495-95863880-5f61-11eb-841d-c2f2a5aa0ffe.png">
 
 ## 2. Setup VM
 Clone this repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.7**.
@@ -14,12 +13,14 @@ $ cd yolov5
 $ pip install -r requirements.txt  # install dependencies
 ```
 
-## 3. Start
-- **Train:**  `$ python train.py`
-- **Test:**  `$ python test.py`
-- **Detect:**  `$ python detect.py`
+## 3. Run Commands
+```bash
+$ python train.py  # train a model
+$ python test.py --weights yolov5s.pt  # test a model for Precision, Recall and mAP
+$ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
+```
 
-<img width="1015" alt="Screen Shot 2019-11-30 at 2 25 06 PM" src="https://user-images.githubusercontent.com/26833433/69906773-700d9700-137d-11ea-9a5f-b5c541b61930.png">
+<img width="1015" alt="GCP terminal" src="https://user-images.githubusercontent.com/26833433/105813160-47266900-5f64-11eb-9fa7-c43f45635de0.png">
 
 ## Optional Extras
 
