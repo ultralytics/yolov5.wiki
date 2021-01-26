@@ -6,15 +6,12 @@ Select a PyTorch >=1.7 image from the [GCP marketplace](https://console.cloud.go
 <img width="912" alt="Screen Shot 2019-11-23 at 11 16 01 AM" src="https://user-images.githubusercontent.com/26833433/69485379-c198ad80-0de2-11ea-9a23-a581d4fa83a7.png">
 
 ## 2. Setup VM
-Clone repo:
-```bash
-$ git clone https://github.com/ultralytics/yolov5
-$ cd yolov5
-```
+Clone this repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.7**.
 
-Install dependencies:
 ```bash
-$ pip install -r requirements.txt
+$ git clone https://github.com/ultralytics/yolov5  # clone repo
+$ cd yolov5
+$ pip install -r requirements.txt  # install dependencies
 ```
 
 ## 3. Start
