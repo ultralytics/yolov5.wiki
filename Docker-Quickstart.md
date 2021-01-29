@@ -1,4 +1,4 @@
-To get started using this repo quickly using our latest Docker Image follow the instructions below. Other quickstart options for this repo include our [Jupyter Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> and a [GCP Deep Learning VM](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart). 
+To get started using this repo quickly using our latest Docker Image follow the instructions below. Other quickstart options for this repo include our [Colab Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> and a [GCP Deep Learning VM](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart). 
 
 ## 1. Install Docker and Nvidia-Docker
 
