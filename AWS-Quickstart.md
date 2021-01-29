@@ -59,7 +59,7 @@ $ cd yolov5
 $ pip install -r requirements.txt  # install dependencies
 ```
 
-Then get started training, testing and detecting 
+Then get started training, testing and detecting!
 ```bash
 $ python train.py  # train a model
 $ python test.py --weights yolov5s.pt  # test a model for Precision, Recall and mAP
