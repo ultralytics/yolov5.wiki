@@ -11,9 +11,12 @@ Create and account or sign-in to the AWS console at https://aws.amazon.com/conso
 In the EC2 part of the AWS console, click the **Launch instance** button.
 <img width="800" alt="Launch" src="https://user-images.githubusercontent.com/26833433/106323950-204e8800-622d-11eb-915d-5c90406973ea.png">
 
+
+### Choose an Amazon Machine Image (AMI)
 Enter 'Deep Learning' in the search field and select the most recent Ubuntu Deep Learning AMI (recommended), or select an alternative Deep Learning AMI. See [Choosing Your DLAMI](https://docs.aws.amazon.com/dlami/latest/devguide/options.html) for more information about selecting an AMI.
 <img width="800" alt="Choose AMI" src="https://user-images.githubusercontent.com/26833433/106326107-c9e34880-6230-11eb-97c9-3b5fc2f4e2ff.png">
 
+### Select an Instance Type
 
 A GPU instance is recommended for most deep learning purposes. Training new models will be faster on a GPU instance than a CPU instance. You can scale sub-linearly when you have multi-GPU instances or if you use distributed training across many instances with GPUs. To set up distributed training, see [Distrbuted Training](https://docs.aws.amazon.com/dlami/latest/devguide/distributed-training.html).
 
@@ -31,6 +34,8 @@ DLAMI instances provide tooling to monitor and optimize your GPU processes. For 
 
 <img width="800" alt="Choose Type" src="https://user-images.githubusercontent.com/26833433/106324624-52141e80-622e-11eb-9662-1a376d9c887d.png">
 
+### Configure Instance Details
+
 Amazon EC2 Spot Instances let you take advantage of unused EC2 capacity in the AWS cloud. Spot Instances are available at up to a 70% discount compared to On-Demand prices. We recommend a persistent spot instance, which will save your data and restart automatically when spot instance availability returns after spot instance termination. For full-price On-Demand instances leave these settings to their default values. 
 
 <img width="800" alt="Spot Request" src="https://user-images.githubusercontent.com/26833433/106324835-ac14e400-622e-11eb-8853-df5ec9b16dfc.png">
@@ -41,11 +46,12 @@ Complete Steps 4-7 to finalize your instance hardware and security settings and 
 ## 3. Connect to Instance
 
 Select the check box next to your running instance, and then click connect. You can copy paste the SSH terminal command into a terminal of your choice to connect to your instance.
+
 <img width="800" alt="Connect" src="https://user-images.githubusercontent.com/26833433/106325530-cf8c5e80-622f-11eb-9f64-5b313a9d57a1.png">
 
 
-## 4. Run YOLOv5
-Clone this repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.7**.
+## 4. Run YOLOv5 🚀
+Once you have logged in to your instance, clone this repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.7**.
 
 ```bash
 $ git clone https://github.com/ultralytics/yolov5  # clone repo
@@ -53,7 +59,7 @@ $ cd yolov5
 $ pip install -r requirements.txt  # install dependencies
 ```
 
-And then get started training, testing and detecting.
+Then get started training, testing and detecting 
 ```bash
 $ python train.py  # train a model
 $ python test.py --weights yolov5s.pt  # test a model for Precision, Recall and mAP
