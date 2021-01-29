@@ -30,9 +30,10 @@ Note: The size of your model should be a factor in selecting an instance. If you
 
 Check out [EC2 Instance Types](https://aws.amazon.com/ec2/instance-types/) and choose Accelerated Computing to see the different GPU instance options.
 
+<img width="800" alt="Choose Type" src="https://user-images.githubusercontent.com/26833433/106324624-52141e80-622e-11eb-9662-1a376d9c887d.png">
+
 DLAMI instances provide tooling to monitor and optimize your GPU processes. For more information on overseeing your GPU processes, see [GPU Monitoring and Optimization](https://docs.aws.amazon.com/dlami/latest/devguide/tutorial-gpu.html). For pricing see [On Demand Pricing](https://aws.amazon.com/ec2/pricing/on-demand/) and [Spot Pricing](https://aws.amazon.com/ec2/spot/pricing/).
 
-<img width="800" alt="Choose Type" src="https://user-images.githubusercontent.com/26833433/106324624-52141e80-622e-11eb-9662-1a376d9c887d.png">
 
 ### Configure Instance Details
 
