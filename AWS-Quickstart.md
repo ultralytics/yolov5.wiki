@@ -11,7 +11,7 @@ Create and account or sign-in to the AWS console at https://aws.amazon.com/conso
 In the EC2 part of the AWS console, click the **Launch instance** button.
 <img width="800" alt="Launch" src="https://user-images.githubusercontent.com/26833433/106323950-204e8800-622d-11eb-915d-5c90406973ea.png">
 
-Enter 'Deep Learning' in the search field and select the most recent Ubuntu Deep Learning AMI.
+Enter 'Deep Learning' in the search field and select the most recent Ubuntu Deep Learning AMI (recommended), or select an alternative Deep Learning AMI. See [Choosing Your DLAMI](https://docs.aws.amazon.com/dlami/latest/devguide/options.html) for more information about selecting an AMI.
 <img width="800" alt="Choose AMI" src="https://user-images.githubusercontent.com/26833433/106326107-c9e34880-6230-11eb-97c9-3b5fc2f4e2ff.png">
 
 
