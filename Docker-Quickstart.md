@@ -30,11 +30,11 @@ sudo docker run --ipc=host --gpus all -it ultralytics/yolov5:latest
 ```
 
 ## 4. Run Commands
-Once the container is launched and you are inside it, you will have a terminal window in which you can run all regular bash commands, such as:
-- `ls .`
-- `ls ../coco`
-- `python train.py`
-- `python test.py`
-- `python detect.py`
+Run commands from within the running Docker container, i.e.:
+```bash
+$ python train.py  # train a model
+$ python test.py --weights yolov5s.pt  # test a model for Precision, Recall and mAP
+$ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
+```
 
 <img width="1015" src="https://user-images.githubusercontent.com/26833433/87348727-0c9a3900-c50a-11ea-8495-bfa0229aa5a9.png">
