@@ -59,8 +59,8 @@ The label file corresponding to the above image contains 2 persons (class `0`) a
 
 Organize your train and val images and labels according to the example below. In this example we assume `/coco128` is **next to** the `/yolov5` directory. **YOLOv5 locates labels automatically for each image** by replacing the last instance of `/images/` in each image path with `/labels/`. For example: 
 ```bash
-coco/images/train2017/000000109622.jpg  # image
-coco/labels/train2017/000000109622.txt  # label
+dataset/images/im0.jpg  # image
+dataset/labels/im0.txt  # label
 ```
 
 <img width="700" src="https://user-images.githubusercontent.com/26833433/83666389-bab4d980-a581-11ea-898b-b25471d37b83.jpg">
