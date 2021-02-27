@@ -52,7 +52,7 @@ After using a tool like [CVAT](https://github.com/opencv/cvat), [makesense.ai](h
 
 The label file corresponding to the above image contains 2 persons (class `0`) and a tie (class `27`):
 
-<img width="475" src="https://user-images.githubusercontent.com/26833433/98809572-0bc4d580-241e-11eb-844e-eee756f878c2.png">
+<p align="center"><img width="450" src="https://user-images.githubusercontent.com/26833433/98809572-0bc4d580-241e-11eb-844e-eee756f878c2.png"></p>
 
 
 ### 3. Organize Directories
@@ -63,7 +63,7 @@ dataset/images/im0.jpg  # image
 dataset/labels/im0.txt  # label
 ```
 
-<img width="700" src="https://user-images.githubusercontent.com/26833433/83666389-bab4d980-a581-11ea-898b-b25471d37b83.jpg">
+<p align="center"><img width="700" src="https://user-images.githubusercontent.com/26833433/83666389-bab4d980-a581-11ea-898b-b25471d37b83.jpg"></p>
 
 ### 4. Select a Model
 
@@ -134,4 +134,3 @@ YOLOv5 may be run in any of the following up-to-date verified environments (with
 ![CI CPU testing](https://github.com/ultralytics/yolov5/workflows/CI%20CPU%20testing/badge.svg)
 
 If this badge is green, all [YOLOv5 GitHub Actions](https://github.com/ultralytics/yolov5/actions) Continuous Integration (CI) tests are currently passing. CI tests verify correct operation of YOLOv5 training ([train.py](https://github.com/ultralytics/yolov5/blob/master/train.py)), testing ([test.py](https://github.com/ultralytics/yolov5/blob/master/test.py)), inference ([detect.py](https://github.com/ultralytics/yolov5/blob/master/detect.py)) and export ([export.py](https://github.com/ultralytics/yolov5/blob/master/models/export.py)) on MacOS, Windows, and Ubuntu every 24 hours and on every commit.
-
