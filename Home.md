@@ -1,4 +1,4 @@
-Welcome to the YOLOv5 wiki!
+Welcome to the YOLOv5 🚀 wiki!
 
 ## Tutorials
 
