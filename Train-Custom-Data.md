@@ -52,7 +52,7 @@ After using a tool like [CVAT](https://github.com/opencv/cvat), [makesense.ai](h
 
 The label file corresponding to the above image contains 2 persons (class `0`) and a tie (class `27`):
 
-<p align="center"><img width="450" src="https://user-images.githubusercontent.com/26833433/98809572-0bc4d580-241e-11eb-844e-eee756f878c2.png"></p>
+<p align="center"><img width="428" src="https://user-images.githubusercontent.com/26833433/112467037-d2568c00-8d66-11eb-8796-55402ac0d62f.png"></p>
 
 
 ### 3. Organize Directories
@@ -63,7 +63,8 @@ dataset/images/im0.jpg  # image
 dataset/labels/im0.txt  # label
 ```
 
-<p align="center"><img width="700" src="https://user-images.githubusercontent.com/26833433/83666389-bab4d980-a581-11ea-898b-b25471d37b83.jpg"></p>
+<p align="center"><img width="698" src="https://user-images.githubusercontent.com/26833433/112467887-e18a0980-8d67-11eb-93af-6505620ff8aa.png"></p>
+
 
 ### 4. Select a Model
 
@@ -93,7 +94,9 @@ $ pip install wandb
 ```
 
 During training you will see live updates at [https://www.wandb.com/](https://www.wandb.com/), and you can create [Detailed Reports](https://wandb.ai/glenn-jocher/yolov5_tutorial/reports/YOLOv5-COCO128-Tutorial-Results--VmlldzozMDI5OTY) of your results using the W&B Reports tool.
-<img src="https://user-images.githubusercontent.com/26833433/98184457-bd3da580-1f0a-11eb-8461-95d908a71893.jpg" width="1000">
+
+<p align="center"><img width="800" src="https://user-images.githubusercontent.com/26833433/112469341-a8eb2f80-8d69-11eb-959a-dd85d3997bcf.jpg"></p>
+
 
 ### Local Logging
 
@@ -101,13 +104,13 @@ All results are logged by default to `runs/train`, with a new experiment directo
 
 
 `train_batch0.jpg` shows train batch 0 mosaics and labels:  
-> <img src="https://user-images.githubusercontent.com/26833433/83667642-90fcb200-a583-11ea-8fa3-338bbf7da194.jpeg" width="750">
+> <img src="https://user-images.githubusercontent.com/26833433/83667642-90fcb200-a583-11ea-8fa3-338bbf7da194.jpeg" width="600">
 
 `test_batch0_labels.jpg` shows test batch 0 labels:  
-> <img src="https://user-images.githubusercontent.com/26833433/83667626-8c37fe00-a583-11ea-997b-0923fe59b29b.jpeg" width="750">
+> <img src="https://user-images.githubusercontent.com/26833433/83667626-8c37fe00-a583-11ea-997b-0923fe59b29b.jpeg" width="600">
 
 `test_batch0_pred.jpg` shows test batch 0 _predictions_:  
-> <img src="https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg" width="750">
+> <img src="https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg" width="600">
 
 
 Training losses and performance metrics are also logged to [Tensorboard](https://www.tensorflow.org/tensorboard) and a custom `results.txt` logfile which is plotted as `results.png` (below) after training completes. Here we show YOLOv5s trained on COCO128 to 300 epochs, starting from scratch (blue), and from pretrained `--weights yolov5s.pt` (orange).
@@ -116,6 +119,7 @@ Training losses and performance metrics are also logged to [Tensorboard](https:/
 from utils.utils import plot_results 
 plot_results(save_dir='runs/train/exp')  # plot results.txt as results.png
 ```
+
 <img src="https://user-images.githubusercontent.com/26833433/97808309-8182b180-1c66-11eb-8461-bffe1a79511d.png" width="800">
 
 
