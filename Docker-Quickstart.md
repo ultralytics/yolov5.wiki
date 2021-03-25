@@ -37,4 +37,4 @@ $ python test.py --weights yolov5s.pt  # test a model for Precision, Recall and 
 $ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
 ```
 
-<img width="1015" src="https://user-images.githubusercontent.com/26833433/87348727-0c9a3900-c50a-11ea-8495-bfa0229aa5a9.png">
+<p align="center"><img width="1000" src="https://user-images.githubusercontent.com/26833433/112548245-35264280-8dbc-11eb-990e-2aa89cd999ba.jpg"></p>
