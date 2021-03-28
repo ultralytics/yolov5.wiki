@@ -116,7 +116,7 @@ All results are logged by default to `runs/train`, with a new experiment directo
 Training losses and performance metrics are also logged to [Tensorboard](https://www.tensorflow.org/tensorboard) and a custom `results.txt` logfile which is plotted as `results.png` (below) after training completes. Here we show YOLOv5s trained on COCO128 to 300 epochs, starting from scratch (blue), and from pretrained `--weights yolov5s.pt` (orange).
 
 ```python
-from utils.utils import plot_results 
+from utils.plots import plot_results 
 plot_results(save_dir='runs/train/exp')  # plot results.txt as results.png
 ```
 
