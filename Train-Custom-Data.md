@@ -7,7 +7,7 @@ Clone this repo, download tutorial dataset, and install [requirements.txt](https
 ```bash
 $ git clone https://github.com/ultralytics/yolov5  # clone repo
 $ cd yolov5
-$ pip install -r requirements.txt  # install dependencies
+$ pip install -r requirements.txt  # install
 ```
 
 ## Train On Custom Data
