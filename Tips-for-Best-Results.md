@@ -4,8 +4,6 @@ Most of the time good results can be obtained with no changes to the models or t
 
 If you start a discussion or raise an issue about your training results **we recommend you provide the maximum amount of information possible** for the best community response, including results plots (train losses, val losses, P, R, mAP), PR curve, confusion matrix, training mosaics, test results and dataset statistics such as labels.png. All of these are located in your `project/name` directory, typically `yolov5/runs/train/exp`.
 
-Below is the full Ultralytics guide for users looking to get the best results from YOLOv5 trainings.
-
 ## Dataset
 
 - **Images per class.** ≥1.5k images per class
