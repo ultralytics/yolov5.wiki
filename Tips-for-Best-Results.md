@@ -1,4 +1,4 @@
-👋 Hello! This is a guide for achieving the best real-world results when training YOLOv5 🚀. These are **recommendations** and not requirements, but the closer these recommendations are followed the better the chances are that your training will produce good results.
+👋 Hello! This is a guide for achieving the best real-world results when training YOLOv5 🚀. These are **recommendations** and not requirements, but the closer these recommendations are followed the higher the likelihood that you will be happy with your training results 😃.
 
 Most of the time good results can be obtained with no changes to the models or training settings, **provided your dataset is sufficiently large and well labelled**. If at first you don't get good results, there are steps you might be able to take to improve, but we always recommend users first train with all default settings before considering any changes. This helps establish a performance baseline and spot areas for improvement.
 
