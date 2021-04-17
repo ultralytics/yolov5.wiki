@@ -1,5 +1,6 @@
 Ultralytics 2021  
-www.ultralytics.com  
+https://ultralytics.com
 
-[Manufacturing Services Agreement](https://www.ultralytics.com/manufacturing-services-agreement)  
-[Privacy Policy](https://www.ultralytics.com/privacy) 
+[Terms of Use](https://ultralytics.com/terms-of-use)
+[Privacy Policy](https://ultralytics.com/privacy) 
+[Manufacturing Services Agreement](https://ultralytics.com/manufacturing-services-agreement)  
