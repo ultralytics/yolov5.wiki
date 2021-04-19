@@ -1,6 +1,6 @@
 👋 Hello! This is an advanced guide for achieving the best real-world results when training YOLOv5 🚀 (first-time users should start with the [Train Custom Data Tutorial](https://github.com/ultralytics/yolov5/wiki/Train-Custom-Data)). These are **recommendations** and not requirements, but the closer these recommendations are followed the higher the likelihood that you will be happy with your training results 😃.
 
-Most of the time good results can be obtained with no changes to the models or training settings, **provided your dataset is sufficiently large and well labelled**. If at first you don't get good results, there are steps you might be able to take to improve, but we always recommend users first train with all default settings before considering any changes. This helps establish a performance baseline and spot areas for improvement.
+Most of the time good results can be obtained with no changes to the models or training settings, **provided your dataset is sufficiently large and well labelled**. If at first you don't get good results, there are steps you might be able to take to improve, but we always recommend users **first train with all default settings** before considering any changes. This helps establish a performance baseline and spot areas for improvement.
 
 If you start a discussion or raise an issue about your training results **we recommend you provide the maximum amount of information possible** for the best community response, including results plots (train losses, val losses, P, R, mAP), PR curve, confusion matrix, training mosaics, test results and dataset statistics such as labels.png. All of these are located in your `project/name` directory, typically `yolov5/runs/train/exp`.
 
@@ -11,7 +11,7 @@ If you start a discussion or raise an issue about your training results **we rec
 - **Image variety.** Must be representative of deployed environment. For real-world use cases we recommend images from different times of day, different seasons, different weather, different lighting, different angles, different sources (scraped online, collected locally, different cameras) etc.
 - **Label consistency.** All instances of all classes in all images must be labelled. Partial labelling will not work.
 - **Label accuracy.** Labels must closely enclose each object. No space should exist between an object and it's bounding box. No objects should be missing a label.
-- **Background images.** Background images are images with no objects that are added to a dataset to reduce False Positives (FP). We recommend about 0-10% background images to help reduce FPs (COCO has 1000 background images for reference, 1% of the total).
+- **Background images.** Background images are images with no objects that are added to a dataset to reduce False Positives (FP). We recommend about 0-10% background images to help reduce FPs (COCO has 1000 background images for reference, 1% of the total). Background images added to a dataset do not require labels.
 
 <a href="https://arxiv.org/abs/1405.0312"><img width="800" src="https://user-images.githubusercontent.com/26833433/109398377-82b0ac00-78f1-11eb-9c76-cc7820669d0d.png" alt="COCO Analysis"></a>
 
