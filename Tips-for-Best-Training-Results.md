@@ -29,7 +29,7 @@ python train.py --data custom.yaml --weights yolov5s.pt
                                              yolov5l.pt
                                              yolov5x.pt
 ```
-- **Start from Scratch.** Recommended for large datasets (i.e. COCO, Objects365, OIv6) Pass the model architecture yaml you are interested in, along with an empty `--weights ''` argument:
+- **Start from Scratch.** Recommended for large datasets (i.e. COCO, Objects365, OIv6). Pass the model architecture yaml you are interested in, along with an empty `--weights ''` argument:
 ```bash
 python train.py --data custom.yaml --weights '' --cfg yolov5s.yaml
                                                       yolov5m.yaml
