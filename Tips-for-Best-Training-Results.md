@@ -28,6 +28,7 @@ python train.py --data custom.yaml --weights yolov5s.pt
                                              yolov5m.pt
                                              yolov5l.pt
                                              yolov5x.pt
+                                             custom_pretrained.pt
 ```
 - **Start from Scratch.** Recommended for large datasets (i.e. COCO, Objects365, OIv6). Pass the model architecture yaml you are interested in, along with an empty `--weights ''` argument:
 ```bash
