@@ -1,4 +1,4 @@
-🚀  This guide explains how to train your own **custom dataset** with YOLOv5.
+📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀.
 
 ## Before You Start
 
