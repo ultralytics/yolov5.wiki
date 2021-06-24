@@ -8,8 +8,8 @@ We've put together a full guide for users looking to get the best results on the
 
 ## Dataset
 
-- **Images per class.** ≥1.5k images per class
-- **Instances per class.** ≥10k instances (labeled objects) per class total
+- **Images per class.** ≥ 1500 images per class recommended
+- **Instances per class.** ≥ 10000 instances (labeled objects) per class recommended
 - **Image variety.** Must be representative of deployed environment. For real-world use cases we recommend images from different times of day, different seasons, different weather, different lighting, different angles, different sources (scraped online, collected locally, different cameras) etc.
 - **Label consistency.** All instances of all classes in all images must be labelled. Partial labelling will not work.
 - **Label accuracy.** Labels must closely enclose each object. No space should exist between an object and it's bounding box. No objects should be missing a label.
