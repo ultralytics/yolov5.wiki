@@ -117,8 +117,7 @@ from utils.plots import plot_results
 plot_results(save_dir='runs/train/exp')  # manually plot results.txt as results.png
 ```
 
-<img src="https://user-images.githubusercontent.com/26833433/97808309-8182b180-1c66-11eb-8461-bffe1a79511d.png" width="800">
-<p align="left"><img width="800" alt="YOLOv5 Models" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/results_COCO128.png"></p>
+<p align="left"><img width="800" alt="COCO128 Training Results" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/results_COCO128.png"></p>
 
 ## Environments
 
