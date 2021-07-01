@@ -1,4 +1,4 @@
-📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 25 June 2021.
+📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 1 July 2021.
 
 ## Before You Start
 
@@ -110,15 +110,15 @@ All results are logged by default to `runs/train`, with a new experiment directo
 > <img src="https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg" width="600">
 
 
-Training losses and performance metrics are also logged to [Tensorboard](https://www.tensorflow.org/tensorboard) and a custom `results.txt` logfile which is plotted as `results.png` (below) after training completes. Here we show YOLOv5s trained on COCO128 to 300 epochs, starting from scratch (blue), and from pretrained `--weights yolov5s.pt` (orange).
+Training results are automatically logged to [Tensorboard](https://www.tensorflow.org/tensorboard) and `runs/train/exp/results.txt`, which is plotted as `results.png` (below) after training completes. You can also plot any `results.txt` file manually:
 
 ```python
 from utils.plots import plot_results 
-plot_results(save_dir='runs/train/exp')  # plot results.txt as results.png
+plot_results(save_dir='runs/train/exp')  # manually plot results.txt as results.png
 ```
 
 <img src="https://user-images.githubusercontent.com/26833433/97808309-8182b180-1c66-11eb-8461-bffe1a79511d.png" width="800">
-
+<p align="left"><img width="800" alt="YOLOv5 Models" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/results_COCO128.png"></p>
 
 ## Environments
 
