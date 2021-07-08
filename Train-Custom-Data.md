@@ -1,4 +1,4 @@
-📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 2 July 2021.
+📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 8 July 2021.
 
 ## Before You Start
 
@@ -101,13 +101,13 @@ All results are logged by default to `runs/train`, with a new experiment directo
 
 
 `train_batch0.jpg` shows train batch 0 mosaics and labels:  
-> <img src="https://user-images.githubusercontent.com/26833433/83667642-90fcb200-a583-11ea-8fa3-338bbf7da194.jpeg" width="600">
+> <img src="https://user-images.githubusercontent.com/26833433/124931219-48bf8700-e002-11eb-84f0-e05d95b118dd.jpg" width="600">
 
 `test_batch0_labels.jpg` shows test batch 0 labels:  
-> <img src="https://user-images.githubusercontent.com/26833433/83667626-8c37fe00-a583-11ea-997b-0923fe59b29b.jpeg" width="600">
+> <img src="https://user-images.githubusercontent.com/26833433/124931217-4826f080-e002-11eb-87b9-ae0925a8c94b.jpg" width="600">
 
 `test_batch0_pred.jpg` shows test batch 0 _predictions_:  
-> <img src="https://user-images.githubusercontent.com/26833433/83667635-90641b80-a583-11ea-8075-606316cebb9c.jpeg" width="600">
+> <img src="https://user-images.githubusercontent.com/26833433/124931209-46f5c380-e002-11eb-9bd5-7a3de2be9851.jpg" width="600">
 
 
 Training results are automatically logged to [Tensorboard](https://www.tensorflow.org/tensorboard) and `runs/train/exp/results.txt`, which is plotted as `results.png` (below) after training completes. You can also plot any `results.txt` file manually:
