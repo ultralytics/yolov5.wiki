@@ -16,7 +16,7 @@ $ pip install -r requirements.txt  # install dependencies
 ## 3. Run Commands
 ```bash
 $ python train.py  # train a model
-$ python test.py --weights yolov5s.pt  # test a model for Precision, Recall and mAP
+$ python val.py --weights yolov5s.pt  # validate a model for Precision, Recall and mAP
 $ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
 ```
 
