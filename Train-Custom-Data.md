@@ -1,8 +1,8 @@
-📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 14 July 2021.
+📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 15 July 2021.
 
 ## Before You Start
 
-Clone this repo, download tutorial dataset, and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.7**.
+Clone this repo, download tutorial dataset, and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt), including **Python>=3.6.0** and **PyTorch>=1.7**.
 
 ```bash
 $ git clone https://github.com/ultralytics/yolov5  # clone repo
