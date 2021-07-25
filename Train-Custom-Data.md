@@ -114,7 +114,7 @@ Training results are automatically logged to [Tensorboard](https://www.tensorflo
 
 ```python
 from utils.plots import plot_results 
-plot_results('runs/train/exp/results.csv')  # plot results.csv as results.png
+plot_results('path/to/results.csv')  # plot 'results.csv' as 'results.png'
 ```
 
 <p align="left"><img width="800" alt="COCO128 Training Results" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/results_COCO128.png"></p>
