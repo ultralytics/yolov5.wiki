@@ -117,7 +117,7 @@ from utils.plots import plot_results
 plot_results('path/to/results.csv')  # plot 'results.csv' as 'results.png'
 ```
 
-<p align="left"><img width="800" alt="COCO128 Training Results" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/results_COCO128.png"></p>
+<p align="left"><img width="800" alt="COCO128 Training Results" src="https://user-images.githubusercontent.com/26833433/126906780-8c5e2990-6116-4de6-b78a-367244a33ccf.png"></p>
 
 ## Environments
 
