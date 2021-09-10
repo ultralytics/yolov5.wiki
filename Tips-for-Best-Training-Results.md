@@ -1,4 +1,4 @@
-👋 Hello! 📚 This guide explains how to produce the best mAP and training results with YOLOv5 🚀.
+👋 Hello! 📚 This guide explains how to produce the best mAP and training results with YOLOv5 🚀. UPDATED 10 September 2021.
 
 Most of the time good results can be obtained with no changes to the models or training settings, **provided your dataset is sufficiently large and well labelled**. If at first you don't get good results, there are steps you might be able to take to improve, but we always recommend users **first train with all default settings** before considering any changes. This helps establish a performance baseline and spot areas for improvement.
 
@@ -30,6 +30,10 @@ python train.py --data custom.yaml --weights yolov5s.pt
                                              yolov5m.pt
                                              yolov5l.pt
                                              yolov5x.pt
+                                             yolov5s6.pt
+                                             yolov5m6.pt
+                                             yolov5l6.pt
+                                             yolov5x6.pt
                                              custom_pretrained.pt
 ```
 - **Start from Scratch.** Recommended for large datasets (i.e. COCO, Objects365, OIv6). Pass the model architecture yaml you are interested in, along with an empty `--weights ''` argument:
@@ -38,8 +42,13 @@ python train.py --data custom.yaml --weights '' --cfg yolov5s.yaml
                                                       yolov5m.yaml
                                                       yolov5l.yaml
                                                       yolov5x.yaml
+                                                      yolov5s6.yaml
+                                                      yolov5m6.yaml
+                                                      yolov5l6.yaml
+                                                      yolov5x6.yaml
 ```
 
+- **P6 models.** P6 models introduced in the [v5.0 release](https://github.com/ultralytics/yolov5/releases/tag/v5.0) such as [YOLOv5s6](https://github.com/ultralytics/yolov5/blob/master/models/hub/yolov5s6.yaml), [YOLOv5m6](https://github.com/ultralytics/yolov5/blob/master/models/hub/yolov5m6.yaml), etc. have a fourth output layer at stride 64 and produce better results for most use cases, particularly with larger images. All P6 models are trained at `--img 1280`. See README [Pretrained Checkpoints](https://github.com/ultralytics/yolov5#pretrained-checkpoints) for additional details.
 
 ## Training Settings
 
