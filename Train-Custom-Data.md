@@ -1,4 +1,4 @@
-📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 29 August 2021.
+📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 23 September 2021.
 
 ## Before You Start
 
@@ -54,14 +54,13 @@ The label file corresponding to the above image contains 2 persons (class `0`) a
 
 ### 3. Organize Directories
 
-Organize your train and val images and labels according to the example below. In this example we assume `/coco128` is **next to** the `/yolov5` directory. **YOLOv5 locates labels automatically for each image** by replacing the last instance of `/images/` in each image path with `/labels/`. For example: 
+Organize your train and val images and labels according to the example below. YOLOv5 assumes  `/coco128` is inside a `/datasets` directory **next to** the `/yolov5` directory. **YOLOv5 locates labels automatically for each image** by replacing the last instance of `/images/` in each image path with `/labels/`. For example: 
 ```bash
-dataset/images/im0.jpg  # image
-dataset/labels/im0.txt  # label
+../datasets/coco128/images/im0.jpg  # image
+../datasets/coco128/labels/im0.txt  # label
 ```
 
-<p align="center"><img width="698" src="https://user-images.githubusercontent.com/26833433/112467887-e18a0980-8d67-11eb-93af-6505620ff8aa.png"></p>
-
+<p align="center"><img width="700" src="https://user-images.githubusercontent.com/26833433/134436012-65111ad1-9541-4853-81a6-f19a3468b75f.png"></p>
 
 ### 4. Select a Model
 
