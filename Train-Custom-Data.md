@@ -14,7 +14,7 @@ pip install -r requirements.txt
 
 ## Train On Custom Data
 
-<p align="center"><a href="https://roboflow.com/?ref=ultralytics"><img width="800" src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/615338ba77195c71bd2c5ab1_computer-vision-flow.png" /></a></p>
+<p align="center"><a href="https://roboflow.com/?ref=ultralytics"><img width="800" src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/615338ba77195c71bd2c5ab1_computer-vision-flow.png"/></a></p>
 
 Creating a custom model to detect your objects is an iterative process of collecting and organizing images, labeling your objects of interest, training a model, deploying it into the wild to make predictions, and then using that deployed model to collect examples of edge cases to repeat and improve.
 
