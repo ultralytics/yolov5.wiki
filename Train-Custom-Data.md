@@ -71,7 +71,7 @@ Organize your train and val images and labels according to the example below. YO
 </details>
 
 <details>
-<summary><b>Option 2 -</b> Use <a href="https://roboflow.com/annotate">Roboflow Annotate</a> to label your custom data automatically in YOLO format 🚀 <b>NEW</b> (click to expand)</summary>
+<summary><b>Option 2 -</b> Use <a href="https://roboflow.com/annotate">Roboflow Annotate</a> (🚀 <b>NEW</b>) to label your custom data automatically in YOLO format (click to expand)</summary>
 
 ### 1.1 Collect Images
 
