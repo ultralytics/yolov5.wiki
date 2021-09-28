@@ -116,7 +116,10 @@ Note: YOLOv5 does online augmentation during training, so we do not recommend
 applying any augmentation steps in Roboflow for training with YOLOv5. But we
 recommend applying the following preprocessing steps:
 
-![Recommended Preprocessing Steps](images/roboflow-preprocessing.png)
+<p align="center">
+  <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
+  <img width="800" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-preprocessing.png"></a>
+</p>
 
 * **Auto-Orient** - to strip EXIF orientation from your images.
 * **Resize (Stretch)** - to the square input size of your model (640x640 is the YOLOv5 default).
@@ -125,12 +128,12 @@ Generating a version will give you a point in time snapshot of your dataset so
 you can always go back and compare your future model training runs against it,
 even if you add more images or change its configuration later.
 
-![Export in YOLOv5 Format](images/roboflow-export.png)
+![Export in YOLOv5 Format](https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-export.png)
 
 Export in `YOLOv5 Pytorch` format, then copy the snippet into your training
 script or notebook to download your dataset.
 
-![Roboflow dataset download snippet](images/roboflow-snippet.png)
+![Roboflow dataset download snippet](https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-snippet.png)
 </details>
 
 
