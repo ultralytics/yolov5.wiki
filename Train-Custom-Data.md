@@ -1,8 +1,8 @@
-📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 23 September 2021.
+📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 28 September 2021.
 
 ## Before You Start
 
-Clone repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) in a [**Python>=3.6.0**](https://www.python.org/) environment, including [**PyTorch>=1.7**](https://pytorch.org/get-started/locally/). [Models](https://github.com/ultralytics/yolov5/tree/master/models) and [datasets](https://github.com/ultralytics/yolov5/tree/master/data) download automatically from the latest YOLOv5 [release](https://github.com/ultralytics/yolov5/releases).
+Clone the repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) in a [**Python>=3.6.0**](https://www.python.org/) environment, including [**PyTorch>=1.7**](https://pytorch.org/get-started/locally/). [Models](https://github.com/ultralytics/yolov5/tree/master/models) and [datasets](https://github.com/ultralytics/yolov5/tree/master/data) download automatically from the latest YOLOv5 [release](https://github.com/ultralytics/yolov5/releases).
 
 ```bash
 git clone https://github.com/ultralytics/yolov5
@@ -12,7 +12,14 @@ pip install -r requirements.txt
 
 ## Train On Custom Data
 
-### 1. Create dataset.yaml
+### 1. Create Dataset
+
+YOLOv5 models must be trained on labelled data in order to learn classes of objects in that data. There are two options for creating your dataset before you start training:
+
+<details>
+<summary>Manually collect and label dataset (click to expand)</summary>
+
+### 1.1 Create dataset.yaml
 
 [COCO128](https://www.kaggle.com/ultralytics/coco128) is an example small tutorial dataset composed of the first 128 images in [COCO](http://cocodataset.org/#home) train2017. These same 128 images are used for both training and validation to verify our training pipeline is capable of overfitting. [data/coco128.yaml](https://github.com/ultralytics/yolov5/blob/master/data/coco128.yaml), shown below, is the dataset config file that defines 1) the dataset root directory `path` and relative paths to `train` / `val` / `test` image directories (or *.txt files with image paths), 2) the number of classes `nc` and 3) a list of class `names`:
 ```yaml
@@ -36,7 +43,7 @@ names: [ 'person', 'bicycle', 'car', 'motorcycle', 'airplane', 'bus', 'train', '
 ```
 
 
-### 2. Create Labels
+### 1.2 Create Labels
 
 After using a tool like [CVAT](https://github.com/opencv/cvat) or [makesense.ai](https://www.makesense.ai/) to label your images, export your labels to **YOLO format**, with one `*.txt` file per image (if no objects in image, no `*.txt` file is required). The `*.txt` file specifications are:
 
@@ -52,7 +59,7 @@ The label file corresponding to the above image contains 2 persons (class `0`) a
 <p align="center"><img width="428" src="https://user-images.githubusercontent.com/26833433/112467037-d2568c00-8d66-11eb-8796-55402ac0d62f.png"></p>
 
 
-### 3. Organize Directories
+### 1.3 Organize Directories
 
 Organize your train and val images and labels according to the example below. YOLOv5 assumes  `/coco128` is inside a `/datasets` directory **next to** the `/yolov5` directory. **YOLOv5 locates labels automatically for each image** by replacing the last instance of `/images/` in each image path with `/labels/`. For example: 
 ```bash
@@ -61,14 +68,76 @@ Organize your train and val images and labels according to the example below. YO
 ```
 
 <p align="center"><img width="700" src="https://user-images.githubusercontent.com/26833433/134436012-65111ad1-9541-4853-81a6-f19a3468b75f.png"></p>
+</details>
 
-### 4. Select a Model
+<details>
+<summary>Use <a href="https://roboflow.com/annotate">Roboflow Annotate</a> to label and export your custom data automatically in YOLO format 🚀 <b>NEW</b> (click to expand)</summary>
+
+### 1.1 Collect Images
+
+Your model will learn by example. Training on images similar to the ones it will
+see in the wild is of the utmost importance. Ideally, you will collect a wide
+variety of images from the same configuration (camera, angle, lighting, etc) as you will ultimately deploy your project.
+
+If this is not possible, you can start from
+[a public dataset](https://universe.roboflow.com/?ref=ultralytics)
+to train your initial model and then
+[sample images from the wild during inference](https://blog.roboflow.com/computer-vision-active-learning-tips/?ref=ultralytics)
+to improve your dataset and model iteratively.
+
+### 1.2 Create Labels
+
+Once you have collected images, you will need to annotate the objects of interest
+to create a ground truth for your model to learn from.
+
+[![Roboflow Annotate](images/roboflow-annotate.gif)](https://app.roboflow.com/?model=yolov5&ref=ultralytics)
+
+[Roboflow Annotate](https://roboflow.com/annotate?ref=ultralytics) is a simple
+web-based tool for managing and labeling your images with your team and exporting
+them in [YOLOv5's annotation format](https://roboflow.com/formats/yolov5-pytorch-txt?ref=ultralytics).
+
+### 1.3 Prepare Dataset for YOLOv5
+
+
+#### Prepare, Export, and Host Your Dataset with Roboflow
+
+Whether you [label your images with Roboflow](https://roboflow.com/annotate?ref=ultralytics) or not, you can use it to convert your dataset into
+YOLO format, create a YOLOv5 YAML configuration file, and host it for importing
+into your training script.
+
+[Create a free Roboflow account](https://app.roboflow.com/?model=yolov5&ref=ultralytics)
+and upload your dataset to a `Public` workspace, label any unannotated images,
+then generate and export a version of your dataset in `YOLOv5 Pytorch` format.
+
+Note: YOLOv5 does online augmentation during training, so we do not recommend
+applying any augmentation steps in Roboflow for training with YOLOv5. But we
+recommend applying the following preprocessing steps:
+
+![Recommended Preprocessing Steps](images/roboflow-preprocessing.png)
+
+* **Auto-Orient** - to strip EXIF orientation from your images.
+* **Resize (Stretch)** - to the square input size of your model (640x640 is the YOLOv5 default).
+
+Generating a version will give you a point in time snapshot of your dataset so
+you can always go back and compare your future model training runs against it,
+even if you add more images or change its configuration later.
+
+![Export in YOLOv5 Format](images/roboflow-export.png)
+
+Export in `YOLOv5 Pytorch` format, then copy the snippet into your training
+script or notebook to download your dataset.
+
+![Roboflow dataset download snippet](images/roboflow-snippet.png)
+</details>
+
+
+### 2. Select a Model
 
 Select a pretrained model to start training from. Here we select [YOLOv5s](https://github.com/ultralytics/yolov5/blob/master/models/yolov5s.yaml), the smallest and fastest model available. See our README [table](https://github.com/ultralytics/yolov5#pretrained-checkpoints) for a full comparison of all models.
 
 <p align="center"><img width="700" alt="YOLOv5 Models" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/model_comparison.png"></p>
 
-### 5. Train
+### 3. Train
 
 Train a YOLOv5s model on COCO128 by specifying dataset, batch-size, image size and either pretrained `--weights yolov5s.pt` (recommended), or randomly initialized `--weights '' --cfg yolov5s.yaml` (not recommended). Pretrained weights are auto-downloaded from the [latest YOLOv5 release](https://github.com/ultralytics/yolov5/releases).
 
@@ -77,12 +146,11 @@ Train a YOLOv5s model on COCO128 by specifying dataset, batch-size, image size a
 $ python train.py --img 640 --batch 16 --epochs 3 --data coco128.yaml --weights yolov5s.pt
 ```
 
-All training results are saved to `runs/train/` with incrementing run directories, i.e. `runs/train/exp2`, `runs/train/exp3` etc. For more details see the Training section of our Google Colab Notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> <a href="https://www.kaggle.com/ultralytics/yolov5"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a>
+All training results are saved to `runs/train/` with incrementing run directories, i.e. `runs/train/exp2`, `runs/train/exp3` etc. For more details see the Training section of our tutorial notebook. <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> <a href="https://www.kaggle.com/ultralytics/yolov5"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a>
 
+### 4. Visualize
 
-## Visualize
-
-### Weights & Biases Logging (🚀 NEW)
+#### Weights & Biases Logging (🚀 NEW)
 
 [Weights & Biases](https://wandb.ai/site?utm_campaign=repo_yolo_traintutorial) (W&B) is now integrated with YOLOv5 for real-time visualization and cloud logging of training runs. This allows for better run comparison and introspection, as well improved visibility and collaboration among team members. To enable W&B logging install `wandb`, and then train normally (you will be guided setup on first use).
 ```bash
@@ -94,7 +162,7 @@ During training you will see live updates at [https://wandb.ai](https://wandb.ai
 <p align="center"><img width="800" src="https://user-images.githubusercontent.com/26833433/112469341-a8eb2f80-8d69-11eb-959a-dd85d3997bcf.jpg"></p>
 
 
-### Local Logging
+#### Local Logging
 
 All results are logged by default to `runs/train`, with a new experiment directory created for each new training as `runs/train/exp2`, `runs/train/exp3`, etc. View train and val jpgs to see mosaics, labels, predictions and augmentation effects. Note an Ultralytics **Mosaic Dataloader** is used for training (shown below), which combines 4 images into 1 mosaic during training.
 
@@ -111,11 +179,20 @@ All results are logged by default to `runs/train`, with a new experiment directo
 Training results are automatically logged to [Tensorboard](https://www.tensorflow.org/tensorboard) and [CSV](https://github.com/ultralytics/yolov5/pull/4148) as `results.csv`, which is plotted as `results.png` (below) after training completes. You can also plot any `results.csv` file manually:
 
 ```python
-from utils.plots import plot_results 
+from utils.plots import plot_results
 plot_results('path/to/results.csv')  # plot 'results.csv' as 'results.png'
 ```
 
 <p align="left"><img width="800" alt="COCO128 Training Results" src="https://user-images.githubusercontent.com/26833433/126906780-8c5e2990-6116-4de6-b78a-367244a33ccf.png"></p>
+
+## Next Steps
+
+Once your model is trained you can use your best checkpoint `best.pt` to:
+* Run [CLI](https://github.com/ultralytics/yolov5#quick-start-examples) or [Python](https://github.com/ultralytics/yolov5/issues/36) inference
+* [Validate](https://github.com/ultralytics/yolov5/blob/master/val.py) accuracy on train, val and test splits
+* [Export](https://github.com/ultralytics/yolov5/issues/251) into TensorFlow, Keras, ONNX, TFlite, TF.js, CoreML and TensorRT formats
+* [Evolve](https://github.com/ultralytics/yolov5/issues/607) hyperparameters to improve performance
+
 
 ## Environments
 
