@@ -1,5 +1,7 @@
 📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 28 September 2021.
 
+Use this guide with [the YOLOv5 Custom Training Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/custom-training.ipynb). <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/custom-training.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
+
 ## Before You Start
 
 Clone the repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) in a [**Python>=3.6.0**](https://www.python.org/) environment, including [**PyTorch>=1.7**](https://pytorch.org/get-started/locally/). [Models](https://github.com/ultralytics/yolov5/tree/master/models) and [datasets](https://github.com/ultralytics/yolov5/tree/master/data) download automatically from the latest YOLOv5 [release](https://github.com/ultralytics/yolov5/releases).
@@ -12,12 +14,78 @@ pip install -r requirements.txt
 
 ## Train On Custom Data
 
+<p align="center"><a href="https://roboflow.com/?ref=ultralytics"><img src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/615338ba77195c71bd2c5ab1_computer-vision-flow.png" /></a></p>
+
+Creating a custom model to detect your objects is an iterative process of collecting and organizing images, labeling your objects of interest, training a model, deploying it into the wild to make predictions, and then using that deployed model to collect examples of edge cases to repeat and improve.
+
 ### 1. Create Dataset
 
 YOLOv5 models must be trained on labelled data in order to learn classes of objects in that data. There are two options for creating your dataset before you start training:
 
 <details>
-<summary><b>Option 1 -</b> Manually create dataset (click to expand)</summary>
+<summary>Use <a href="https://roboflow.com/?ref=ultralytics">Roboflow</a> to label, prepare, and host your custom data automatically in YOLO format 🚀 <b>NEW</b> (click to expand)</summary>
+
+### 1.1 Collect Images
+
+Your model will learn by example. Training on images similar to the ones it will
+see in the wild is of the utmost importance. Ideally, you will collect a wide
+variety of images from the same configuration (camera, angle, lighting, etc) as you will ultimately deploy your project.
+
+If this is not possible, you can start from
+[a public dataset](https://universe.roboflow.com/?ref=ultralytics)
+to train your initial model and then
+[sample images from the wild during inference](https://blog.roboflow.com/computer-vision-active-learning-tips/?ref=ultralytics)
+to improve your dataset and model iteratively.
+
+### 1.2 Create Labels
+
+Once you have collected images, you will need to annotate the objects of interest
+to create a ground truth for your model to learn from.
+
+<p align="center"><a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics" title="Create a Free Roboflow Account"><img src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/6152a275ad4b4ac20cd2e21a_roboflow-annotate.gif" /></a></p>
+
+[Roboflow Annotate](https://roboflow.com/annotate?ref=ultralytics) is a simple
+web-based tool for managing and labeling your images with your team and exporting
+them in [YOLOv5's annotation format](https://roboflow.com/formats/yolov5-pytorch-txt?ref=ultralytics).
+
+### 1.3 Prepare Dataset for YOLOv5
+
+
+#### Prepare, Export, and Host Your Dataset with Roboflow
+
+Whether you [label your images with Roboflow](https://roboflow.com/annotate?ref=ultralytics) or not, you can use it to convert your dataset into
+YOLO format, create a YOLOv5 YAML configuration file, and host it for importing
+into your training script.
+
+[Create a free Roboflow account](https://app.roboflow.com/?model=yolov5&ref=ultralytics)
+and upload your dataset to a `Public` workspace, label any unannotated images,
+then generate and export a version of your dataset in `YOLOv5 Pytorch` format.
+
+Note: YOLOv5 does online augmentation during training, so we do not recommend
+applying any augmentation steps in Roboflow for training with YOLOv5. But we
+recommend applying the following preprocessing steps:
+
+<p align="center"><img src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/6152a273477fccf42a0fd3d6_roboflow-preprocessing.png" title="Recommended Preprocessing Steps" /></p>
+
+* **Auto-Orient** - to strip EXIF orientation from your images.
+* **Resize (Stretch)** - to the square input size of your model (640x640 is the YOLOv5 default).
+
+Generating a version will give you a point in time snapshot of your dataset so
+you can always go back and compare your future model training runs against it,
+even if you add more images or change its configuration later.
+
+<p align="center"><img src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/6152a2733fd1da943619934e_roboflow-export.png" title="Export in YOLOv5 Format" /></p>
+
+Export in `YOLOv5 Pytorch` format, then copy the snippet into your training
+script or notebook to download your dataset.
+
+<p align="center"><img src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/6152a273a92e4f5cb72594df_roboflow-snippet.png" title="Roboflow dataset download snippet" /></p>
+
+Now continue with `2. Select a Model`.
+</details>
+
+<details>
+<summary>Or manually prepare your dataset (click to expand)</summary>
 
 ### 1.1 Create dataset.yaml
 
@@ -45,7 +113,7 @@ names: [ 'person', 'bicycle', 'car', 'motorcycle', 'airplane', 'bus', 'train', '
 
 ### 1.2 Create Labels
 
-After using a tool like [CVAT](https://github.com/opencv/cvat) or [makesense.ai](https://www.makesense.ai/) to label your images, export your labels to **YOLO format**, with one `*.txt` file per image (if no objects in image, no `*.txt` file is required). The `*.txt` file specifications are:
+After using a tool like [Roboflow Annotate](https://roboflow.com/annotate?ref=ultralytics) to label your images, export your labels to **YOLO format**, with one `*.txt` file per image (if no objects in image, no `*.txt` file is required). The `*.txt` file specifications are:
 
 - One row per object
 - Each row is `class x_center y_center width height` format.
@@ -61,85 +129,13 @@ The label file corresponding to the above image contains 2 persons (class `0`) a
 
 ### 1.3 Organize Directories
 
-Organize your train and val images and labels according to the example below. YOLOv5 assumes  `/coco128` is inside a `/datasets` directory **next to** the `/yolov5` directory. **YOLOv5 locates labels automatically for each image** by replacing the last instance of `/images/` in each image path with `/labels/`. For example: 
+Organize your train and val images and labels according to the example below. YOLOv5 assumes  `/coco128` is inside a `/datasets` directory **next to** the `/yolov5` directory. **YOLOv5 locates labels automatically for each image** by replacing the last instance of `/images/` in each image path with `/labels/`. For example:
 ```bash
 ../datasets/coco128/images/im0.jpg  # image
 ../datasets/coco128/labels/im0.txt  # label
 ```
 
 <p align="center"><img width="700" src="https://user-images.githubusercontent.com/26833433/134436012-65111ad1-9541-4853-81a6-f19a3468b75f.png"></p>
-</details>
-
-<details>
-<summary><b>Option 2 -</b> Use <a href="https://roboflow.com/annotate">Roboflow Annotate</a> (🚀 <b>NEW</b>) to label your custom data automatically in YOLO format (click to expand)</summary>
-
-### 1.1 Collect Images
-
-Your model will learn by example. Training on images similar to the ones it will
-see in the wild is of the utmost importance. Ideally, you will collect a wide
-variety of images from the same configuration (camera, angle, lighting, etc) as you will ultimately deploy your project.
-
-If this is not possible, you can start from
-[a public dataset](https://universe.roboflow.com/?ref=ultralytics)
-to train your initial model and then
-[sample images from the wild during inference](https://blog.roboflow.com/computer-vision-active-learning-tips/?ref=ultralytics)
-to improve your dataset and model iteratively.
-
-### 1.2 Create Labels
-
-Once you have collected images, you will need to annotate the objects of interest
-to create a ground truth for your model to learn from.
-
-<p align="center">
-  <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
-  <img width="600" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-annotate.gif"></a>
-</p>
-
-[Roboflow Annotate](https://roboflow.com/annotate?ref=ultralytics) is a simple
-web-based tool for managing and labeling your images with your team and exporting
-them in [YOLOv5's annotation format](https://roboflow.com/formats/yolov5-pytorch-txt?ref=ultralytics).
-
-### 1.3 Prepare Dataset for YOLOv5
-
-
-#### Prepare, Export, and Host Your Dataset with Roboflow
-
-Whether you [label your images with Roboflow](https://roboflow.com/annotate?ref=ultralytics) or not, you can use it to convert your dataset into
-YOLO format, create a YOLOv5 YAML configuration file, and host it for importing
-into your training script.
-
-[Create a free Roboflow account](https://app.roboflow.com/?model=yolov5&ref=ultralytics)
-and upload your dataset to a `Public` workspace, label any unannotated images,
-then generate and export a version of your dataset in `YOLOv5 Pytorch` format.
-
-Note: YOLOv5 does online augmentation during training, so we do not recommend
-applying any augmentation steps in Roboflow for training with YOLOv5. But we
-recommend applying the following preprocessing steps:
-
-<p align="center">
-  <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
-  <img width="450" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-preprocessing.png"></a>
-</p>
-
-* **Auto-Orient** - to strip EXIF orientation from your images.
-* **Resize (Stretch)** - to the square input size of your model (640x640 is the YOLOv5 default).
-
-Generating a version will give you a point in time snapshot of your dataset so
-you can always go back and compare your future model training runs against it,
-even if you add more images or change its configuration later.
-
-<p align="center">
-  <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
-  <img width="450" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-export.png"></a>
-</p>
-
-Export in `YOLOv5 Pytorch` format, then copy the snippet into your training
-script or notebook to download your dataset.
-
-<p align="center">
-  <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
-  <img width="450" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-snippet.png"></a>
-</p>
 </details>
 
 
@@ -202,8 +198,9 @@ plot_results('path/to/results.csv')  # plot 'results.csv' as 'results.png'
 Once your model is trained you can use your best checkpoint `best.pt` to:
 * Run [CLI](https://github.com/ultralytics/yolov5#quick-start-examples) or [Python](https://github.com/ultralytics/yolov5/issues/36) inference on new images and videos
 * [Validate](https://github.com/ultralytics/yolov5/blob/master/val.py) accuracy on train, val and test splits
-* [Export](https://github.com/ultralytics/yolov5/issues/251) to TensorFlow, Keras, ONNX, TFlite, TF.js, CoreML and TensorRT formats
+* [Export](https://github.com/ultralytics/yolov5/issues/251) into TensorFlow, Keras, ONNX, TFlite, TF.js, CoreML and TensorRT formats
 * [Evolve](https://github.com/ultralytics/yolov5/issues/607) hyperparameters to improve performance
+* [Improve](https://docs.roboflow.com/adding-data/upload-api?ref=ultralytics) your model by sampling real-world images and adding them to your dataset
 
 
 ## Environments
