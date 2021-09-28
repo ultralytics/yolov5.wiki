@@ -118,7 +118,7 @@ recommend applying the following preprocessing steps:
 
 <p align="center">
   <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
-  <img width="800" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-preprocessing.png"></a>
+  <img width="500" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-preprocessing.png"></a>
 </p>
 
 * **Auto-Orient** - to strip EXIF orientation from your images.
@@ -128,12 +128,18 @@ Generating a version will give you a point in time snapshot of your dataset so
 you can always go back and compare your future model training runs against it,
 even if you add more images or change its configuration later.
 
-![Export in YOLOv5 Format](https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-export.png)
+<p align="center">
+  <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
+  <img width="500" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-export.png"></a>
+</p>
 
 Export in `YOLOv5 Pytorch` format, then copy the snippet into your training
 script or notebook to download your dataset.
 
-![Roboflow dataset download snippet](https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-snippet.png)
+<p align="center">
+  <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
+  <img width="500" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-snippet.png"></a>
+</p>
 </details>
 
 
