@@ -17,7 +17,7 @@ pip install -r requirements.txt
 YOLOv5 models must be trained on labelled data in order to learn classes of objects in that data. There are two options for creating your dataset before you start training:
 
 <details>
-<summary>**Option 1:** Manually create dataset (click to expand)</summary>
+<summary><b>Option 1 -</b> Manually create dataset (click to expand)</summary>
 
 ### 1.1 Create dataset.yaml
 
@@ -71,7 +71,7 @@ Organize your train and val images and labels according to the example below. YO
 </details>
 
 <details>
-<summary>**Option 2:** Use <a href="https://roboflow.com/annotate">Roboflow Annotate</a> to label your custom data automatically in YOLO format 🚀 <b>NEW</b> (click to expand)</summary>
+<summary><b>Option 2 -</b> Use <a href="https://roboflow.com/annotate">Roboflow Annotate</a> to label your custom data automatically in YOLO format 🚀 <b>NEW</b> (click to expand)</summary>
 
 ### 1.1 Collect Images
 
