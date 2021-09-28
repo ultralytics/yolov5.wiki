@@ -188,9 +188,9 @@ plot_results('path/to/results.csv')  # plot 'results.csv' as 'results.png'
 ## Next Steps
 
 Once your model is trained you can use your best checkpoint `best.pt` to:
-* Run [CLI](https://github.com/ultralytics/yolov5#quick-start-examples) or [Python](https://github.com/ultralytics/yolov5/issues/36) inference
+* Run [CLI](https://github.com/ultralytics/yolov5#quick-start-examples) or [Python](https://github.com/ultralytics/yolov5/issues/36) inference on new images and videos
 * [Validate](https://github.com/ultralytics/yolov5/blob/master/val.py) accuracy on train, val and test splits
-* [Export](https://github.com/ultralytics/yolov5/issues/251) into TensorFlow, Keras, ONNX, TFlite, TF.js, CoreML and TensorRT formats
+* [Export](https://github.com/ultralytics/yolov5/issues/251) to TensorFlow, Keras, ONNX, TFlite, TF.js, CoreML and TensorRT formats
 * [Evolve](https://github.com/ultralytics/yolov5/issues/607) hyperparameters to improve performance
 
 
