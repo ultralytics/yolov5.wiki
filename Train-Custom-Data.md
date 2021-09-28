@@ -92,7 +92,7 @@ to create a ground truth for your model to learn from.
 
 <p align="center">
   <a href="https://app.roboflow.com/?model=yolov5&ref=ultralytics">
-  <img width="500" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-annotate.gif"></a>
+  <img width="600" src="https://github.com/roboflow-ai/yolov5/wiki/images/roboflow-annotate.gif"></a>
 </p>
 
 [Roboflow Annotate](https://roboflow.com/annotate?ref=ultralytics) is a simple
