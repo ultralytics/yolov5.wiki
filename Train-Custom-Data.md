@@ -1,4 +1,4 @@
-📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 28 September 2021.
+📚 This guide explains how to train your own **custom dataset** with YOLOv5 🚀. UPDATED 29 September 2021.
 
 Use this guide with [the YOLOv5 Custom Training Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/custom-training.ipynb). <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/custom-training.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
 
@@ -14,7 +14,7 @@ pip install -r requirements.txt
 
 ## Train On Custom Data
 
-<p align="center"><a href="https://roboflow.com/?ref=ultralytics"><img width="800" src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/615338ba77195c71bd2c5ab1_computer-vision-flow.png"/></a></p>
+<p align="center"><a href="https://roboflow.com/?ref=ultralytics"><img src="https://uploads-ssl.webflow.com/5f6bc60e665f54545a1e52a5/615338ba77195c71bd2c5ab1_computer-vision-flow.png" /></a></p>
 
 Creating a custom model to detect your objects is an iterative process of collecting and organizing images, labeling your objects of interest, training a model, deploying it into the wild to make predictions, and then using that deployed model to collect examples of edge cases to repeat and improve.
 
@@ -167,8 +167,7 @@ $ pip install wandb
 
 During training you will see live updates at [https://wandb.ai](https://wandb.ai/site?utm_campaign=repo_yolo_traintutorial), and you can create [Detailed Reports](https://wandb.ai/glenn-jocher/yolov5_tutorial/reports/YOLOv5-COCO128-Tutorial-Results--VmlldzozMDI5OTY) of your results using the W&B Reports tool.
 
-<p align="center"><img width="800" src="https://user-images.githubusercontent.com/26833433/112469341-a8eb2f80-8d69-11eb-959a-dd85d3997bcf.jpg"></p>
-
+<p align="center"><img width="960" alt="Weights & Biases dashboard" src="https://user-images.githubusercontent.com/26833433/135390767-c28b050f-8455-4004-adb0-3b730386e2b2.png"></p>
 
 #### Local Logging
 
