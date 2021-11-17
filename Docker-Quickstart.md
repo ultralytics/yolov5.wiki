@@ -19,9 +19,9 @@ Run an interactive instance of this image (called a "container") using `-it`:
 sudo docker run --ipc=host -it ultralytics/yolov5:latest
 ```
 
-Run a container with **local file access** (like COCO training data in `/coco`) using `-v`:
+Run a container with **local file access** (like COCO training data in `/datasets`) using `-v`:
 ```bash
-sudo docker run --ipc=host -it -v "$(pwd)"/coco:/usr/src/coco ultralytics/yolov5:latest
+sudo docker run --ipc=host -it -v "$(pwd)"/datasets:/usr/src/datasets ultralytics/yolov5:latest
 ```
 
 Run a container with **GPU access** using `--gpus all`:
