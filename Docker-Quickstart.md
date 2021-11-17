@@ -37,7 +37,7 @@ sudo docker run --ipc=host -it --gpus all ultralytics/yolov5:latest
 
 ## 4. Run YOLOv5 🚀
 
-Then get started training, testing, detecting and exporting YOLOv5 within the running Docker container!
+Start training, testing, detecting and exporting YOLOv5 models within the running Docker container!
 ```bash
 $ python train.py  # train a model
 $ python val.py --weights yolov5s.pt  # validate a model for Precision, Recall and mAP
