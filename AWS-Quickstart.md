@@ -52,19 +52,19 @@ Select the check box next to your running instance, and then click connect. You 
 
 
 ## 4. Run YOLOv5 🚀
-Once you have logged in to your instance, clone this repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.7**.
-
+Once you have logged in to your instance, clone this repo and install dependencies. You will want [**Python>=3.6.0**](https://www.python.org/) with all [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) installed including [**PyTorch>=1.7**](https://pytorch.org/get-started/locally/).
 ```bash
-$ git clone https://github.com/ultralytics/yolov5  # clone repo
+$ git clone https://github.com/ultralytics/yolov5
 $ cd yolov5
-$ pip install -r requirements.txt  # install dependencies
+$ pip install -r requirements.txt
 ```
 
-Then get started training, testing and detecting!
+Then get started training, testing, detecting and exporting YOLOv5!
 ```bash
 $ python train.py  # train a model
 $ python val.py --weights yolov5s.pt  # validate a model for Precision, Recall and mAP
 $ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
+$ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export to other formats
 ```
 
 ## Optional Extras
