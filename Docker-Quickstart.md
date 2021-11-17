@@ -32,7 +32,7 @@ Run a container with **GPU access** using `--gpus all`:
 sudo docker run --ipc=host -it --gpus all ultralytics/yolov5:latest
 ```
 
-<p align="center"><img width="900" src="https://user-images.githubusercontent.com/26833433/112548245-35264280-8dbc-11eb-990e-2aa89cd999ba.jpg"></p>
+<p align="center"><img width="1000" src="https://user-images.githubusercontent.com/26833433/142224770-6e57caaf-ac01-4719-987f-c37d1b6f401f.png"></p>
 
 
 ## 4. Run YOLOv5 🚀
