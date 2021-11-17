@@ -23,7 +23,8 @@ $ python detect.py --weights yolov5s.pt --source path/to/images  # run inference
 $ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export models to other formats
 ```
 
-<img width="1015" alt="GCP terminal" src="https://user-images.githubusercontent.com/26833433/105813160-47266900-5f64-11eb-9fa7-c43f45635de0.png">
+<img width="1000" alt="GCP terminal" src="https://user-images.githubusercontent.com/26833433/142223900-275e5c9e-e2b5-43f7-a21c-35c4ca7de87c.png">
+
 
 ## Optional Extras
 
