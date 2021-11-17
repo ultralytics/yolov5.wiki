@@ -13,11 +13,14 @@ $ cd yolov5
 $ pip install -r requirements.txt
 ```
 
-## 3. Run Commands
+## 4. Run YOLOv5 🚀
+
+Start training, testing, detecting and exporting YOLOv5 models on your VM!
 ```bash
 $ python train.py  # train a model
 $ python val.py --weights yolov5s.pt  # validate a model for Precision, Recall and mAP
 $ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
+$ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export to other formats
 ```
 
 <img width="1015" alt="GCP terminal" src="https://user-images.githubusercontent.com/26833433/105813160-47266900-5f64-11eb-9fa7-c43f45635de0.png">
