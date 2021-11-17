@@ -13,7 +13,7 @@ $ cd yolov5
 $ pip install -r requirements.txt
 ```
 
-## 4. Run YOLOv5 🚀
+## 3. Run YOLOv5 🚀
 
 Start training, testing, detecting and exporting YOLOv5 models on your VM!
 ```bash
