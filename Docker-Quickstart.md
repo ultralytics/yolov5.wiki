@@ -26,7 +26,7 @@ sudo docker run --ipc=host -it -v "$(pwd)"/datasets:/usr/src/datasets ultralytic
 
 Run a container with **GPU access** using `--gpus all`:
 ```bash
-sudo docker run --ipc=host --gpus all -it ultralytics/yolov5:latest
+sudo docker run --ipc=host -it --gpus all ultralytics/yolov5:latest
 ```
 
 <p align="center"><img width="900" src="https://user-images.githubusercontent.com/26833433/112548245-35264280-8dbc-11eb-990e-2aa89cd999ba.jpg"></p>
