@@ -5,12 +5,12 @@ Select a **Deep Learning VM** from the [GCP marketplace](https://console.cloud.g
 <img width="1000" alt="GCP Marketplace" src="https://user-images.githubusercontent.com/26833433/105811495-95863880-5f61-11eb-841d-c2f2a5aa0ffe.png">
 
 ## 2. Setup VM
-Clone this repo and install [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) dependencies, including **Python>=3.8** and **PyTorch>=1.7**.
 
+Install YOLOv5: [**Python>=3.6.0**](https://www.python.org/) with all [requirements.txt](https://github.com/ultralytics/yolov5/blob/master/requirements.txt) installed including [**PyTorch>=1.7**](https://pytorch.org/get-started/locally/). To get started:
 ```bash
-$ git clone https://github.com/ultralytics/yolov5  # clone repo
+$ git clone https://github.com/ultralytics/yolov5
 $ cd yolov5
-$ pip install -r requirements.txt  # install dependencies
+$ pip install -r requirements.txt
 ```
 
 ## 3. Run Commands
