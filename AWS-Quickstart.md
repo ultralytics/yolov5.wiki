@@ -59,7 +59,7 @@ $ cd yolov5
 $ pip install -r requirements.txt
 ```
 
-Then get started training, testing, detecting and exporting YOLOv5!
+Then start training, testing, detecting and exporting YOLOv5 models!
 ```bash
 $ python train.py  # train a model
 $ python val.py --weights yolov5s.pt  # validate a model for Precision, Recall and mAP
