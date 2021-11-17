@@ -20,7 +20,7 @@ Start training, testing, detecting and exporting YOLOv5 models on your VM!
 $ python train.py  # train a model
 $ python val.py --weights yolov5s.pt  # validate a model for Precision, Recall and mAP
 $ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
-$ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export to other formats
+$ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export models to other formats
 ```
 
 <img width="1015" alt="GCP terminal" src="https://user-images.githubusercontent.com/26833433/105813160-47266900-5f64-11eb-9fa7-c43f45635de0.png">
