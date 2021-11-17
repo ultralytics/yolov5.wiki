@@ -32,8 +32,6 @@ Run a container with **GPU access** using `--gpus all`:
 sudo docker run --ipc=host -it --gpus all ultralytics/yolov5:latest
 ```
 
-<p align="center"><img width="1000" src="https://user-images.githubusercontent.com/26833433/142224770-6e57caaf-ac01-4719-987f-c37d1b6f401f.png"></p>
-
 
 ## 4. Run YOLOv5 🚀
 
@@ -44,3 +42,5 @@ $ python val.py --weights yolov5s.pt  # validate a model for Precision, Recall a
 $ python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
 $ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export models to other formats
 ```
+
+<p align="center"><img width="1000" src="https://user-images.githubusercontent.com/26833433/142224770-6e57caaf-ac01-4719-987f-c37d1b6f401f.png"></p>
