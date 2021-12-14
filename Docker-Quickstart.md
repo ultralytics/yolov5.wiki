@@ -72,3 +72,32 @@ $ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export m
         <img src="https://github.com/ultralytics/yolov5/releases/download/v1.0/logo-social-instagram.png" width="3%"/>
     </a>
 </div>
+
+## `ultralytics/yolov5:latest-cpu` Image
+
+```dockerfile
+FROM ubuntu:latest
+
+# Install linux packages
+RUN apt update && apt install -y python3-pip zip htop screen libgl1-mesa-glx
+RUN alias python=python3
+
+# Install python dependencies
+COPY requirements.txt .
+RUN python3 -m pip install --no-cache --upgrade pip
+RUN pip uninstall -y nvidia-tensorboard nvidia-tensorboard-plugin-dlprof
+RUN pip install --no-cache -r requirements.txt coremltools onnx onnxruntime tensorflow-cpu gsutil notebook
+RUN pip install --no-cache -U numpy Pillow
+RUN pip install --no-cache torch==1.10.0+cpu torchvision==0.11.1+cpu -f https://download.pytorch.org/whl/cpu/torch_stable.html
+# RUN pip install --no-cache torch==1.10.0+cu113 torchvision==0.11.1+cu113 -f https://download.pytorch.org/whl/cu113/torch_stable.html
+
+# Create working directory
+RUN mkdir -p /usr/src/app
+WORKDIR /usr/src/app
+
+# Copy contents
+COPY . /usr/src/app
+
+# Downloads to user config dir
+ADD https://ultralytics.com/assets/Arial.ttf /root/.config/Ultralytics/
+```
