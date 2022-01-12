@@ -1,4 +1,4 @@
-👋 Hello! 📚 This guide explains how to produce the best mAP and training results with YOLOv5 🚀. UPDATED 10 September 2021.
+👋 Hello! 📚 This guide explains how to produce the best mAP and training results with YOLOv5 🚀. UPDATED 11 January 2022.
 
 Most of the time good results can be obtained with no changes to the models or training settings, **provided your dataset is sufficiently large and well labelled**. If at first you don't get good results, there are steps you might be able to take to improve, but we always recommend users **first train with all default settings** before considering any changes. This helps establish a performance baseline and spot areas for improvement.
 
@@ -24,31 +24,22 @@ Larger models like YOLOv5x and [YOLOv5x6](https://github.com/ultralytics/yolov5/
 
 <p align="center"><img width="700" alt="YOLOv5 Models" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/model_comparison.png"></p>
 
-- **Start from Pretrained weights.** Recommended for small to medium sized datasets (i.e. VOC, VisDrone, GlobalWheat). Pass the name of the model to the `--weights` argument. Models download automatically from the [latest YOLOv5 release](https://github.com/ultralytics/yolov5/releases).
+- **Start from Pretrained weights.** Recommended for small to medium sized datasets (i.e. [VOC](https://github.com/ultralytics/yolov5/blob/master/data/VOC.yaml), [VisDrone](https://github.com/ultralytics/yolov5/blob/master/data/VisDrone.yaml), [GlobalWheat](https://github.com/ultralytics/yolov5/blob/master/data/GlobalWheat2020.yaml)). Pass the name of the model to the `--weights` argument. Models download automatically from the [latest YOLOv5 release](https://github.com/ultralytics/yolov5/releases).
 ```bash
 python train.py --data custom.yaml --weights yolov5s.pt
                                              yolov5m.pt
                                              yolov5l.pt
                                              yolov5x.pt
-                                             yolov5s6.pt
-                                             yolov5m6.pt
-                                             yolov5l6.pt
-                                             yolov5x6.pt
                                              custom_pretrained.pt
 ```
-- **Start from Scratch.** Recommended for large datasets (i.e. COCO, Objects365, OIv6). Pass the model architecture yaml you are interested in, along with an empty `--weights ''` argument:
+- **Start from Scratch.** Recommended for large datasets (i.e. [COCO](https://github.com/ultralytics/yolov5/blob/master/data/coco.yaml), [Objects365](https://github.com/ultralytics/yolov5/blob/master/data/Objects365.yaml), [OIv6](https://storage.googleapis.com/openimages/web/index.html)). Pass the model architecture yaml you are interested in, along with an empty `--weights ''` argument:
 ```bash
 python train.py --data custom.yaml --weights '' --cfg yolov5s.yaml
                                                       yolov5m.yaml
                                                       yolov5l.yaml
                                                       yolov5x.yaml
-                                                      yolov5s6.yaml
-                                                      yolov5m6.yaml
-                                                      yolov5l6.yaml
-                                                      yolov5x6.yaml
 ```
 
-- **P6 models.** P6 models introduced in the [v5.0 release](https://github.com/ultralytics/yolov5/releases/tag/v5.0) such as [YOLOv5s6](https://github.com/ultralytics/yolov5/blob/master/models/hub/yolov5s6.yaml), [YOLOv5m6](https://github.com/ultralytics/yolov5/blob/master/models/hub/yolov5m6.yaml), etc. have a fourth output layer at stride 64 and produce better results for most use cases, particularly with larger images. All P6 models are trained at `--img 1280`. See README [Pretrained Checkpoints](https://github.com/ultralytics/yolov5#pretrained-checkpoints) for additional details.
 
 ## Training Settings
 
@@ -61,5 +52,6 @@ Before modifying anything, **first train with default settings to establish a pe
 
 ## Further Reading
 
-If you'd like to know more a good place to start is Karpathy's 'Recipe for Training Neural Networks', which has great ideas for training that apply broadly across all ML domains:
-http://karpathy.github.io/2019/04/25/recipe/
+If you'd like to know more a good place to start is Karpathy's 'Recipe for Training Neural Networks', which has great ideas for training that apply broadly across all ML domains: http://karpathy.github.io/2019/04/25/recipe/
+
+Good luck 🍀 and let us know if you have any other questions!
