@@ -29,10 +29,10 @@ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export mod
 
 ## Optional Extras
 
-Create 128GB of swap memory (to `--cache` large datasets).
+Create 512GB of swap memory (to `--cache` large datasets).
 ```bash
 sudo swapoff /swapfile
-sudo fallocate -l 128G /swapfile
+sudo fallocate -l 512G /swapfile
 sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
