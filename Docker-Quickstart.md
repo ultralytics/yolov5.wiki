@@ -59,7 +59,8 @@ RUN alias python=python3
 COPY requirements.txt .
 RUN python -m pip install --upgrade pip
 RUN pip install --no-cache -r requirements.txt albumentations wandb gsutil notebook \
-    torch==1.10.2+cpu torchvision==0.11.3+cpu -f https://download.pytorch.org/whl/cpu/torch_stable.html
+    coremltools onnx onnx-simplifier onnxruntime openvino-dev tensorflow-cpu \
+    torch==1.11.0+cpu torchvision==0.12.0+cpu -f https://download.pytorch.org/whl/cpu/torch_stable.html
 
 # Create working directory
 RUN mkdir -p /usr/src/app
