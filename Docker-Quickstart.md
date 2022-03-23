@@ -74,6 +74,9 @@ RUN git clone https://github.com/ultralytics/yolov5 /usr/src/app
 
 # Downloads to user config dir
 ADD https://ultralytics.com/assets/Arial.ttf /root/.config/Ultralytics/
+
+# Build and Push
+# t=ultralytics/yolov5:latest-cpu && sudo docker build -t $t . && sudo docker push $t
 ```
 
 
