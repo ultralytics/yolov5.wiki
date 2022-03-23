@@ -60,7 +60,7 @@ RUN alias python=python3
 # Install python dependencies
 COPY requirements.txt .
 RUN python3 -m pip install --upgrade pip
-RUN pip install --no-cache -r requirements.txt albumentations wandb gsutil notebook \
+RUN pip install --no-cache -r requirements.txt albumentations gsutil notebook \
     coremltools onnx onnx-simplifier onnxruntime openvino-dev tensorflow-cpu \
     torch==1.11.0+cpu torchvision==0.12.0+cpu -f https://download.pytorch.org/whl/cpu/torch_stable.html
 
