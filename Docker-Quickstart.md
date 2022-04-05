@@ -79,7 +79,7 @@ ADD https://ultralytics.com/assets/Arial.ttf /root/.config/Ultralytics/
 # t=ultralytics/yolov5:latest-cpu && sudo docker build -t $t . && sudo docker push $t
 
 # Pull and Run
-# t=ultralytics/yolov5:latest-cpu && sudo docker pull $t && sudo docker run -it --ipc=host $t
+# t=ultralytics/yolov5:latest-cpu && sudo docker pull $t && sudo docker run -it --ipc=host -v "$(pwd)"/datasets:/usr/src/datasets $t
 ```
 
 
