@@ -1,4 +1,4 @@
-To get started with YOLOv5 🚀 in a **Docker image** follow the instructions below. Other quickstart options for YOLOv5 include our [Colab Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> <a href="https://www.kaggle.com/ultralytics/yolov5"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a> and a [GCP Deep Learning VM](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart). UPDATED 5 April 2022.
+To get started with YOLOv5 🚀 in a **Docker image** follow the instructions below. Other quickstart options for YOLOv5 include our [Colab Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> <a href="https://www.kaggle.com/ultralytics/yolov5"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a> and a [GCP Deep Learning VM](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart). UPDATED 6 May 2022.
 
 
 ## 1. Install Docker and Nvidia-Docker
@@ -49,6 +49,9 @@ python export.py --weights yolov5s.pt --include onnx coreml tflite  # export mod
 ## `ultralytics/yolov5:latest-cpu` Image
 
 ```dockerfile
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
+
+# Start FROM Ubuntu image https://hub.docker.com/_/ubuntu
 FROM ubuntu:latest
 
 # Install linux packages
@@ -73,10 +76,13 @@ COPY . /usr/src/app
 RUN git clone https://github.com/ultralytics/yolov5 /usr/src/yolov5
 
 # Downloads to user config dir
-ADD https://ultralytics.com/assets/Arial.ttf /root/.config/Ultralytics/
+ADD https://ultralytics.com/assets/Arial.ttf https://ultralytics.com/assets/Arial.Unicode.ttf /root/.config/Ultralytics/
+
+
+# Usage Examples -------------------------------------------------------------------------------------------------------
 
 # Build and Push
-# t=ultralytics/yolov5:latest-cpu && sudo docker build -t $t . && sudo docker push $t
+# t=ultralytics/yolov5:latest-cpu && sudo docker build -f utils/docker/Dockerfile-cpu -t $t . && sudo docker push $t
 
 # Pull and Run
 # t=ultralytics/yolov5:latest-cpu && sudo docker pull $t && sudo docker run -it --ipc=host -v "$(pwd)"/datasets:/usr/src/datasets $t
