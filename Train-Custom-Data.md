@@ -185,8 +185,6 @@ This directory contains train and val statistics, mosaics, labels, predictions a
 
 <img alt="Local logging results" src="https://github.com/ultralytics/yolov5/releases/download/v1.0/image-local_logging.jpg" width="1280"/>
 
-<br>
-
 Results file `results.csv` is updated after each epoch, and then plotted as `results.png` (below) after training completes. You can also plot any `results.csv` file manually:
 
 ```python
