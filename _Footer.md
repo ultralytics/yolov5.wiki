@@ -1,7 +1,7 @@
 Ultralytics 2022  
 https://ultralytics.com
 
-[About Us](https://ultralytics.com/about-us)  
+[About Us](https://ultralytics.com/about)  
 [Join Our Team](https://ultralytics.com/work)  
 [Contact Us](https://ultralytics.com/contact)  
 
