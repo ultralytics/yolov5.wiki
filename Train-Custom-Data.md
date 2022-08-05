@@ -185,6 +185,14 @@ This directory contains train and val statistics, mosaics, labels, predictions a
 
 <img alt="Local logging results" src="https://user-images.githubusercontent.com/26833433/182486932-628e5bb0-cdea-4581-be1d-66f5e4ddada4.jpg" width="1280"/>
 
+`results.csv` is updated after each epoch, and then plotted as `results.png` (below) after training completes. You can also plot any `results.csv` file manually:
+
+```python
+from utils.plots import plot_results
+plot_results('path/to/results.csv')  # plot 'results.csv' as 'results.png'
+```
+
+<p align="left"><img width="800" alt="COCO128 Training Results" src="https://user-images.githubusercontent.com/26833433/126906780-8c5e2990-6116-4de6-b78a-367244a33ccf.png"></p>
 
 ## Next Steps
 
