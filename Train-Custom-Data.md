@@ -184,8 +184,8 @@ Training results are automatically logged with [Tensorboard](https://www.tensorf
 This directory contains train and val statistics, mosaics, labels, predictions and augmentated mosaics, as well as metrics and charts including precision-recall (PR) curves and confusion matrices. 
 
 <img alt="Local logging results" src="https://user-images.githubusercontent.com/26833433/182486932-628e5bb0-cdea-4581-be1d-66f5e4ddada4.jpg" width="1280"/>
-
-`results.csv` is updated after each epoch, and then plotted as `results.png` (below) after training completes. You can also plot any `results.csv` file manually:
+<br>
+Results file `results.csv` is updated after each epoch, and then plotted as `results.png` (below) after training completes. You can also plot any `results.csv` file manually:
 
 ```python
 from utils.plots import plot_results
