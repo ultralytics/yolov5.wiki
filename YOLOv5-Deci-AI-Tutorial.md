@@ -29,7 +29,9 @@ For more information about the Deci platform please visit Deci's [website](https
 
 Go to [https://console.deci.ai/sign-up](https://console.deci.ai/sign-up?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=sign-up) and open your free account. 
 
-**IMAGE1_HERE**
+<a href="https://console.deci.ai/sign-up?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=sign-up">
+<img alt="ClearML Experiment Management UI" src="https://user-images.githubusercontent.com/26833433/183249047-68577230-44f5-422c-8fe1-b000d2b11d4b.jpg" width="1280"/></a>
+
 
 ### Step 2:
 
