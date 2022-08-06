@@ -12,16 +12,13 @@ The Deci platform includes free tools for easily managing, optimizing, and deplo
 
 ### With Deci you can:
 
-- **Improve Inference performance by up to 10X**
-
+- **Improve Inference performance by up to 10X**  
 Automatically compile and quantize your models and evaluate different production settings to achieve better latency, throughout, reduce model size and memory footprint on your hardware.
 
-- **Find the best inference hardware for your application**
-
+- **Find the best inference hardware for your application**  
 Benchmark your model's performance on various hardware (including edge) devices with a click of a button. Eliminate the need to manually setup and test various hardware and production settings.
 
-- **Deploy with a Few Lines of Code**
-
+- **Deploy with a Few Lines of Code**  
 Leverage Deci's python based [inference engine](https://docs.deci.ai/docs/infery?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=infery). Compatible with multiple frameworks and hardware types.
 
 For more information about the Deci platform please visit Deci's [website](https://deci.ai/platform/?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=platform).
