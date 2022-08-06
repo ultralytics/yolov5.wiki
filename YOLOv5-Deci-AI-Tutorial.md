@@ -1,4 +1,4 @@
-📚 This guide explains how to to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://deci.ai/platform/?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=platform)**. UPDATED 6 August 2022.
+📚 This guide explains how to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://deci.ai/platform/?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=platform)**. UPDATED 6 August 2022.
 
 ## Content
 
@@ -19,7 +19,7 @@ Automatically compile and quantize your models and evaluate different production
 Benchmark your model's performance on various hardware (including edge) devices with a click of a button. Eliminate the need to manually setup and test various hardware and production settings.
 
 - **Deploy with a Few Lines of Code**  
-Leverage Deci's python based [inference engine](https://docs.deci.ai/docs/infery?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=infery). Compatible with multiple frameworks and hardware types.
+Leverage Deci's python-based [inference engine](https://docs.deci.ai/docs/infery?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=infery). Compatible with multiple frameworks and hardware types.
 
 For more information about the Deci platform please visit Deci's [website](https://deci.ai/platform/?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=platform).
 
@@ -33,7 +33,7 @@ Go to [https://console.deci.ai/sign-up](https://console.deci.ai/sign-up?utm_sour
 
 ### Step 2:
 
-In order to start optimizing your pre-trained YOLOv5 model,you will need to convert it into an ONNX format. Please follow these simple instructions on [this link](https://github.com/ultralytics/yolov5/issues/251) to convert your model to ONNX format.
+In order to start optimizing your pre-trained YOLOv5 model, you will need to convert it into an ONNX format. Please follow these simple instructions on [this link](https://github.com/ultralytics/yolov5/issues/251) to convert your model to ONNX format.
 
 ### Step 3:
 
