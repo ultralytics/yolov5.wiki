@@ -10,7 +10,7 @@
 
 The Deci platform includes free tools for easily managing, optimizing, and deploying models in any production environment. Deci supports all popular DL frameworks, such as TensorFlow, PyTorch, Keras and ONNX. All you need is our web-based platform or our Python client to run it from your code.
 
-### With Deci you can:
+#### With Deci you can:
 
 - **Improve Inference performance by up to 10X**  
 Automatically compile and quantize your models and evaluate different production settings to achieve better latency, throughout, reduce model size and memory footprint on your hardware.
