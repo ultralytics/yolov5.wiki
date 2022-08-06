@@ -64,7 +64,7 @@ The use of Infery is optional. You can get the python raw files and use them wit
 
 **IMAGE6_HERE**
 
-1. Explore the optimization and benchmark results on the "Insights" tab.
+2. Explore the optimization and benchmark results on the "Insights" tab.
 
 **IMAGE7_HERE**
 
