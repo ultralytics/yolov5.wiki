@@ -10,7 +10,7 @@
 
 The Deci platform includes free tools for easily managing, optimizing, and deploying models in any production environment. Deci supports all popular DL frameworks, such as TensorFlow, PyTorch, Keras and ONNX. All you need is our web-based platform or our Python client to run it from your code.
 
-## With Deci you can:
+### With Deci you can:
 
 - **Improve Inference performance by up to 10X**
 
@@ -28,17 +28,17 @@ For more information about the Deci platform please visit Deci's [website](https
 
 ## First-time setup
 
-Step 1: 
+### Step 1: 
 
 Go to [https://console.deci.ai/sign-up](https://console.deci.ai/sign-up?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=sign-up) and open your free account. 
 
 IMAGE_HERE
 
-Step 2:
+### Step 2:
 
 In order to start optimizing your pre-trained YOLOv5 model,you will need to convert it into an ONNX format. Please follow these simple instructions on [this link](https://github.com/ultralytics/yolov5/issues/251) to convert your model to ONNX format.
 
-Step 3:
+### Step 3:
 
 Go to "Lab" tab and click the "New Model" button in the top right part of the screen to upload your model in the ONNX format.
 
