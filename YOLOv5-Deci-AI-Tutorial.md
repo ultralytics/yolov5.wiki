@@ -1,4 +1,4 @@
-📚 This guide explains how to to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **Deci platform**. UPDATED 6 August 2022.
+📚 This guide explains how to to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://deci.ai/platform/?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=platform)**. UPDATED 6 August 2022.
 
 ## Content
 
