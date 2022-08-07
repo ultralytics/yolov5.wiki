@@ -1,4 +1,4 @@
-📚 This guide explains how to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://deci.ai/platform/?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=platform)**. UPDATED 6 August 2022.
+📚 This guide explains how to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://deci.ai/platform/?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=platform)**. UPDATED 7 August 2022.
 
 ## Content
 
@@ -30,7 +30,7 @@ For more information about the Deci platform please visit Deci's [website](https
 Go to [https://console.deci.ai/sign-up](https://console.deci.ai/sign-up?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=sign-up) and open your free account. 
 
 <a href="https://console.deci.ai/sign-up?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=sign-up">
-<img alt="ClearML Experiment Management UI" src="https://user-images.githubusercontent.com/26833433/183249047-68577230-44f5-422c-8fe1-b000d2b11d4b.jpg" width="1280"/></a>
+<img alt="Deci AI signup page" src="https://user-images.githubusercontent.com/26833433/183249047-68577230-44f5-422c-8fe1-b000d2b11d4b.jpg" width="1280"/></a>
 
 
 ### Step 2:
@@ -41,32 +41,32 @@ In order to start optimizing your pre-trained YOLOv5 model, you will need to con
 
 Go to "Lab" tab and click the "New Model" button in the top right part of the screen to upload your model in the ONNX format.
 
-**IMAGE2_HERE**
+<img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_lab.png" width="1280"/>
 
 Follow the steps of the model upload wizard to select your target hardware as well as desired batch size and quantization level for the model compilation.
 
-**IMAGE3_HERE**
+<img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_add_model.png" width="1280"/>
+
 
 After filling in the relevant information, click "Start". The Deci platform will automatically perform a runtime optimization of your YOLOv5 model for the hardware you selected as well as benchmark your model on various hardware types. This process takes approximately 10 minutes.
 
 Once done, a new row will appear on your screen underneath the baseline model you previously uploaded. Here you can see the optimized version of your pre-trained YOLOv5 model.
 
-**IMAGE4_HERE**
+<img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_runtime_optimization.png" width="1280"/>
 
 
 ## What's next?
 
 1. You can then download your optimized model by clicking on "Deploy" button
 
-**IMAGE5_HERE**
+<img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_deploy_button.png" width="1280" />
 
 You will then be prompted to download your model and receive the instructions on how to install and use Infery - Deci's runtime inference engine.
 
 The use of Infery is optional. You can get the python raw files and use them with any other inference engine of your choice.
 
-**IMAGE6_HERE**
+<img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_deploy_model.png" width="1280"/>
 
 2. Explore the optimization and benchmark results on the "Insights" tab.
 
-**IMAGE7_HERE**
-
+<img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_insights.png" width="1280"/>
