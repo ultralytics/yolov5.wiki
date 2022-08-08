@@ -35,7 +35,7 @@ Go to [https://console.deci.ai/sign-up](https://console.deci.ai/sign-up?utm_sour
 
 ### Step 2:
 
-In order to start optimizing your pre-trained YOLOv5 model, you will need to convert it into an ONNX format. See [YOLOv5 Export Tutorial](https://github.com/ultralytics/yolov5/issues/251) for instructions on to convert your model to ONNX format.
+In order to start optimizing your pre-trained YOLOv5 model, you will need to convert it to ONNX format. See [YOLOv5 Export Tutorial](https://github.com/ultralytics/yolov5/issues/251) for instructions on how to convert your model to ONNX format.
 
 ### Step 3:
 
