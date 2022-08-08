@@ -62,12 +62,12 @@ Once done, a new row will appear on your screen underneath the baseline model yo
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_deploy_button.png" width="1280" />
 <br><br>
 
-You will then be prompted to download your model and receive the instructions on how to install and use Infery - Deci's runtime inference engine.
+You will then be prompted to download your model and receive instructions on how to install and use Infery - Deci's runtime inference engine.
 
 The use of Infery is optional. You can get the python raw files and use them with any other inference engine of your choice.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_deploy_model.png" width="1280"/>
-
+<br><br>
 
 2. Explore the optimization and benchmark results on the "Insights" tab.
 
