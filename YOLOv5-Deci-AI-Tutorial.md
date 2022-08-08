@@ -42,7 +42,7 @@ Go to "Lab" tab and click the "New Model" button in the top right part of the sc
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_lab.png" width="1280"/>
 
-Follow the steps of the model upload wizard to select your target hardware as well as desired batch size and quantization level for the model compilation.
+Follow the steps of the model upload wizard to select your **target hardware** as well as desired **batch size** and **quantization level** for the model compilation.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_add_model.png" width="1280"/>
 
