@@ -39,7 +39,7 @@ In order to start optimizing your pre-trained YOLOv5 model, you will need to con
 
 ### Step 3:
 
-Go to "Lab" tab and click the "New Model" button in the top right part of the screen to upload your model in the ONNX format.
+Go to "Lab" tab and click the "New Model" button in the top right part of the screen to upload your YOLOv5 ONNX model.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_lab.png" width="1280"/>
 
