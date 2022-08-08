@@ -25,19 +25,18 @@ For more information about the Deci platform please visit Deci's [website](https
 
 ## First-time setup
 
-### Step 1: 
+### Step 1
 
 Go to [https://console.deci.ai/sign-up](https://console.deci.ai/sign-up?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=sign-up) and open your free account. 
 
 <a href="https://console.deci.ai/sign-up?utm_source=Github&amp;utm_medium=Ultralytics&amp;utm_campaign=deci-signup-yolov5&amp;utm_content=sign-up">
 <img alt="Deci AI signup page" src="https://user-images.githubusercontent.com/26833433/183249047-68577230-44f5-422c-8fe1-b000d2b11d4b.jpg" width="1280"/></a>
 
-
-### Step 2:
+### Step 2
 
 In order to start optimizing your pre-trained YOLOv5 model, you will need to convert it to ONNX format. See [YOLOv5 Export Tutorial](https://github.com/ultralytics/yolov5/issues/251) for instructions on how to convert your model to ONNX format.
 
-### Step 3:
+### Step 3
 
 Go to "Lab" tab and click the "New Model" button in the top right part of the screen to upload your YOLOv5 ONNX model.
 
