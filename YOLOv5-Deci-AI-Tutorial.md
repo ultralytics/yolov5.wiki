@@ -41,33 +41,33 @@ In order to start optimizing your pre-trained YOLOv5 model, you will need to con
 Go to "Lab" tab and click the "New Model" button in the top right part of the screen to upload your YOLOv5 ONNX model.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_lab.png" width="1280"/>
-<br>
+<br><br>
 
 Follow the steps of the model upload wizard to select your **target hardware** as well as desired **batch size** and **quantization level** for the model compilation.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_add_model.png" width="1280"/>
-<br>
+<br><br>
 
 After filling in the relevant information, click "Start". The Deci platform will automatically perform a runtime optimization of your YOLOv5 model for the hardware you selected as well as benchmark your model on various hardware types. This process takes approximately 10 minutes.
 
 Once done, a new row will appear on your screen underneath the baseline model you previously uploaded. Here you can see the optimized version of your pre-trained YOLOv5 model.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_runtime_optimization.png" width="1280"/>
-<br>
+<br><br>
 
 ## What's next?
 
 1. You can then download your optimized model by clicking on "Deploy" button
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_deploy_button.png" width="1280" />
-<br>
+<br><br>
 
 You will then be prompted to download your model and receive the instructions on how to install and use Infery - Deci's runtime inference engine.
 
 The use of Infery is optional. You can get the python raw files and use them with any other inference engine of your choice.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_deploy_model.png" width="1280"/>
-<br>
+<br><br>
 
 2. Explore the optimization and benchmark results on the "Insights" tab.
 
