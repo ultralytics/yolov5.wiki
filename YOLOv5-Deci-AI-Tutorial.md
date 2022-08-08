@@ -53,7 +53,7 @@ After filling in the relevant information, click "Start". The Deci platform will
 Once done, a new row will appear on your screen underneath the baseline model you previously uploaded. Here you can see the optimized version of your pre-trained YOLOv5 model.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_runtime_optimization.png" width="1280"/>
-<br><br>
+
 
 ## What's next?
 
@@ -67,7 +67,7 @@ You will then be prompted to download your model and receive the instructions on
 The use of Infery is optional. You can get the python raw files and use them with any other inference engine of your choice.
 
 <img alt="Deci AI Lab page" src="https://github.com/Deci-AI/super-gradients/raw/master/documentation/assets/SG_img/Deci_img/Deci_deploy_model.png" width="1280"/>
-<br><br>
+
 
 2. Explore the optimization and benchmark results on the "Insights" tab.
 
