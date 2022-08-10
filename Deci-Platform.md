@@ -1,4 +1,4 @@
-📚 This guide explains how to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://bit.ly/yolov5-deci-platform)**. UPDATED 7 August 2022.
+📚 This guide explains how to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://bit.ly/yolov5-deci-platform)**. UPDATED 10 August 2022.
 
 ## Content
 
