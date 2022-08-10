@@ -1,4 +1,4 @@
-📚 This guide explains how to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://deci.ai/platform/?utm_source=Github&utm_medium=Ultralytics&utm_campaign=deci-signup-yolov5&utm_content=platform)**. UPDATED 7 August 2022.
+📚 This guide explains how to streamline the process of **compiling and quantizing** YOLOv5 🚀 to achieve better performance with the **[Deci platform](https://bit.ly/yolov5-deci-platform)**. UPDATED 7 August 2022.
 
 ## Content
 
@@ -19,17 +19,17 @@ Automatically compile and quantize your models and evaluate different production
 Benchmark your model's performance on various hardware (including edge) devices with a click of a button. Eliminate the need to manually setup and test various hardware and production settings.
 
 - **Deploy with a Few Lines of Code**  
-Leverage Deci's python-based [inference engine](https://docs.deci.ai/docs/infery?utm_source=Github&utm_medium=Ultralytics&utm_campaign=deci-signup-yolov5&utm_content=infery). Compatible with multiple frameworks and hardware types.
+Leverage Deci's python-based [inference engine](https://bit.ly/yolov5-deci-infery). Compatible with multiple frameworks and hardware types.
 
-For more information about the Deci platform please visit Deci's [website](https://deci.ai/platform/?utm_source=Github&utm_medium=Ultralytics&utm_campaign=deci-signup-yolov5&utm_content=platform).
+For more information about the Deci platform please visit Deci's [website](https://bit.ly/yolov5-deci-platform).
 
 ## First-time setup
 
 ### Step 1
 
-Go to [https://console.deci.ai/sign-up](https://console.deci.ai/sign-up?utm_source=Github&utm_medium=Ultralytics&utm_campaign=deci-signup-yolov5&utm_content=sign-up) and open your free account. 
+Go to [https://console.deci.ai/sign-up](https://bit.ly/yolov5-deci-signup) and open your free account. 
 
-<a href="https://console.deci.ai/sign-up?utm_source=Github&utm_medium=Ultralytics&utm_campaign=deci-signup-yolov5&utm_content=sign-up">
+<a href="https://bit.ly/yolov5-deci-signup">
 <img alt="Deci AI signup page" src="https://user-images.githubusercontent.com/26833433/183249047-68577230-44f5-422c-8fe1-b000d2b11d4b.jpg" width="1280"/></a>
 
 ### Step 2
