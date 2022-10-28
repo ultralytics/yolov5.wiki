@@ -1,17 +1,5 @@
 <div align="center">
-
-  <a href="https://www.ultralytics.com" target="_blank">
-    <img src="https://github.com/ultralytics/assets/raw/master/yolov5/v62/splash_wiki.png" width="250">
+  <a href="https://www.ultralytics.com/app_install" target="_blank">
+    <img src="https://user-images.githubusercontent.com/26833433/198739718-825a08b1-6e27-4151-a1d8-d0c04b0d5fc4.png" width="250">
   </a>
-
-  <br>
-  <br>
-  <a href="https://play.google.com/store/apps/details?id=com.ultralytics.ultralytics_app" style="text-decoration:none;">
-    <img src="https://raw.githubusercontent.com/ultralytics/assets/master/app/google-play.svg" width="55%" alt="" /></a>
-  <br>
-  <a href="https://apps.apple.com/xk/app/ultralytics/id1583935240" style="text-decoration:none;">
-    <img src="https://raw.githubusercontent.com/ultralytics/assets/master/app/app-store.svg" width="55%" alt="" /></a>
-  <br>
-  <br>
-
 </div>
