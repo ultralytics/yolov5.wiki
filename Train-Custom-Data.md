@@ -24,7 +24,7 @@ Creating a custom model to detect your objects is an iterative process of collec
 YOLOv5 models must be trained on labelled data in order to learn classes of objects in that data. There are two options for creating your dataset before you start training:
 
 <details>
-<summary>Use <a href="https://roboflow.com/?ref=ultralytics">Roboflow</a> to label, prepare, and host your custom data automatically in YOLO format (click to expand)</summary>
+<summary>Use <a href="https://roboflow.com/?ref=ultralytics">Roboflow</a> to label, prepare, and host your custom data automatically in YOLO format</summary>
 
 ### 1.1 Collect Images
 
@@ -76,8 +76,8 @@ script or notebook to download your dataset.
 Now continue with `2. Select a Model`.
 </details>
 
-<details>
-<summary>Or manually prepare your dataset (click to expand)</summary>
+<details open>
+<summary>Or manually prepare your dataset</summary>
 
 ### 1.1 Create dataset.yaml
 
