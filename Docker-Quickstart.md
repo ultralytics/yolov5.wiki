@@ -1,44 +1,58 @@
-To get started with YOLOv5 🚀 in a **Docker image** follow the instructions below. Other quickstart options for YOLOv5 include our [Colab Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> <a href="https://www.kaggle.com/ultralytics/yolov5"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a> and a [Google](https://github.com/ultralytics/yolov5/wiki/GCP-Quickstart) and [Amazon](https://github.com/ultralytics/yolov5/wiki/AWS-Quickstart) cloud instances. UPDATED 21 May 2022.
+# Get Started with YOLOv5 🚀 in Docker
 
+This tutorial will guide you through the process of setting up and running YOLOv5 in a Docker container. 
 
-## 1. Install Docker and Nvidia-Docker
+You can also explore other quickstart options for YOLOv5, such as our [Colab Notebook](https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb) <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> <a href="https://www.kaggle.com/ultralytics/yolov5"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a>, [GCP Deep Learning VM](https://docs.ultralytics.com/yolov5/environments/yolov5_google_cloud_platform_quickstart_tutorial), and [Amazon AWS](https://docs.ultralytics.com/yolov5/environments/yolov5_amazon_web_services_quickstart_tutorial). *Updated: 21 April 2023*.
 
-Docker images come with all dependencies preinstalled, however Docker itself requires installation, and relies of nvidia driver installations in order to interact properly with local GPU resources. The requirements are: 
-- Nvidia Driver >= 455.23 https://www.nvidia.com/Download/index.aspx
-- Nvidia-Docker https://github.com/NVIDIA/nvidia-docker
-- Docker Engine - CE >= 19.03 https://docs.docker.com/install/
+**Last Updated**: 21 May 2022
 
+## Prerequisites
 
-## 2. Pull Image
-The Ultralytics YOLOv5 DockerHub is https://hub.docker.com/r/ultralytics/yolov5 ![Docker Pulls](https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker). [Docker Autobuild](https://docs.docker.com/docker-hub/builds/) is used to automatically build images from the latest repository commits, so the `ultralytics/yolov5:latest` image hosted on the DockerHub **will always be in sync with the most recent repository commit**. To pull this image:
+1. **Nvidia Driver**: Version 455.23 or higher. Download from [Nvidia's website](https://www.nvidia.com/Download/index.aspx).
+2. **Nvidia-Docker**: Allows Docker to interact with your local GPU. Installation instructions are available on the [Nvidia-Docker GitHub repository](https://github.com/NVIDIA/nvidia-docker).
+3. **Docker Engine - CE**: Version 19.03 or higher. Download and installation instructions can be found on the [Docker website](https://docs.docker.com/install/).
+
+## Step 1: Pull the YOLOv5 Docker Image
+
+The Ultralytics YOLOv5 DockerHub repository is available at [https://hub.docker.com/r/ultralytics/yolov5](https://hub.docker.com/r/ultralytics/yolov5). Docker Autobuild ensures that the `ultralytics/yolov5:latest` image is always in sync with the most recent repository commit. To pull the latest image, run the following command:
+
 ```bash
 sudo docker pull ultralytics/yolov5:latest
 ```
 
+## Step 2: Run the Docker Container
 
-## 3. Run Container
-Run an interactive instance of this image (called a "container") using `-it`:
+### Basic container:
+
+Run an interactive instance of the YOLOv5 Docker image (called a "container") using the `-it` flag:
+
 ```bash
 sudo docker run --ipc=host -it ultralytics/yolov5:latest
 ```
 
-Run a container with **local file access** (like COCO training data in `/datasets`) using `-v`:
+### Container with local file access:
+
+To run a container with access to local files (e.g., COCO training data in `/datasets`), use the `-v` flag:
+
 ```bash
 sudo docker run --ipc=host -it -v "$(pwd)"/datasets:/usr/src/datasets ultralytics/yolov5:latest
 ```
 
-Run a container with **GPU access** using `--gpus all`:
+### Container with GPU access:
+
+To run a container with GPU access, use the `--gpus all` flag:
+
 ```bash
 sudo docker run --ipc=host -it --gpus all ultralytics/yolov5:latest
 ```
 
+## Step 3: Use YOLOv5 🚀 within the Docker Container
 
-## 4. Run YOLOv5 🚀
+Now you can train, test, detect, and export YOLOv5 models within the running Docker container:
 
-Start training, testing, detecting and exporting YOLOv5 models within the running Docker container!
 ```bash
 python train.py  # train a model
-python val.py --weights yolov5s.pt  # validate a model for Precision, Recall and mAP
+python val.py --weights yolov5s.pt  # validate a model for Precision, Recall, and mAP
 python detect.py --weights yolov5s.pt --source path/to/images  # run inference on images and videos
 python export.py --weights yolov5s.pt --include onnx coreml tflite  # export models to other formats
 ```
