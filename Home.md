@@ -3,22 +3,22 @@ Welcome to the Ultralytics YOLOv5 🚀 wiki! Here you'll find useful tutorials, 
 
 ## Tutorials
 
-- [Train Custom Data](https://docs.ultralytics.com/yolov5/train_custom_data) 🚀 RECOMMENDED
-- [Tips for Best Training Results](https://docs.ultralytics.com/yolov5/tips_for_best_training_results) ☘️ RECOMMENDED
-- [Multi-GPU Training](https://docs.ultralytics.com/yolov5/multi_gpu_training)
-- [PyTorch Hub](https://docs.ultralytics.com/yolov5/pytorch_hub) 🌟 NEW
-- [TFLite, ONNX, CoreML, TensorRT Export](https://docs.ultralytics.com/yolov5/export) 🚀
-- [NVIDIA Jetson platform Deployment](https://docs.ultralytics.com/yolov5/jetson_nano) 🌟 NEW
-- [Test-Time Augmentation (TTA)](https://docs.ultralytics.com/yolov5/tta)
-- [Model Ensembling](https://docs.ultralytics.com/yolov5/ensemble)
-- [Model Pruning/Sparsity](https://docs.ultralytics.com/yolov5/pruning_sparsity)
-- [Hyperparameter Evolution](https://docs.ultralytics.com/yolov5/hyp_evolution)
-- [Transfer Learning with Frozen Layers](https://docs.ultralytics.com/yolov5/transfer_learn_frozen)
-- [Architecture Summary](https://docs.ultralytics.com/yolov5/architecture) 🌟 NEW
-- [Roboflow for Datasets](https://docs.ultralytics.com/yolov5/roboflow)
-- [ClearML Logging](https://docs.ultralytics.com/yolov5/clearml) 🌟 NEW
-- [YOLOv5 with Neural Magic's Deepsparse](https://docs.ultralytics.com/yolov5/neural_magic) 🌟 NEW
-- [Comet Logging](https://docs.ultralytics.com/yolov5/comet) 🌟 NEW
+* [Train Custom Data](https://docs.ultralytics.com/yolov5/tutorials/train_custom_data.md) 🚀 RECOMMENDED
+* [Tips for Best Training Results](https://docs.ultralytics.com/yolov5/tutorials/tips_for_best_training_results.md) ☘️
+* [Multi-GPU Training](https://docs.ultralytics.com/yolov5/tutorials/multi_gpu_training_tutorial.md)
+* [PyTorch Hub](https://docs.ultralytics.com/yolov5/tutorials/pytorch_hub_tutorial.md) 🌟 NEW
+* [TFLite, ONNX, CoreML, TensorRT Export](https://docs.ultralytics.com/yolov5/tutorials/model_export_tutorial.md) 🚀
+* [NVIDIA Jetson platform Deployment](https://docs.ultralytics.com/yolov5/tutorials/jetson_nano_tutorial.md) 🌟 NEW
+* [Test-Time Augmentation (TTA)](https://docs.ultralytics.com/yolov5/tutorials/test_time_augmentation_tutorial.md)
+* [Model Ensembling](https://docs.ultralytics.com/yolov5/tutorials/model_ensembling_tutorial.md)
+* [Model Pruning/Sparsity](https://docs.ultralytics.com/yolov5/tutorials/pruning_and_sparsity_tutorial.md)
+* [Hyperparameter Evolution](https://docs.ultralytics.com/yolov5/tutorials/hyperparameter_evolution_tutorial.md)
+* [Transfer Learning with Frozen Layers](https://docs.ultralytics.com/yolov5/tutorials/transfer_learning_with_frozen_layers_tutorial.md)
+* [Architecture Summary](https://docs.ultralytics.com/yolov5/tutorials/architecture_tutorial.md) 🌟 NEW
+* [Roboflow for Datasets, Labeling, and Active Learning](https://docs.ultralytics.com/yolov5/tutorials/roboflow_integration.md)
+* [ClearML Logging](https://docs.ultralytics.com/yolov5/tutorials/clearml_integration_tutorial.md) 🌟 NEW
+* [YOLOv5 with Neural Magic's Deepsparse](https://docs.ultralytics.com/yolov5/tutorials/neural_magic_tutorial.md) 🌟 NEW
+* [Comet Logging](https://docs.ultralytics.com/yolov5/tutorials/comet_integration_tutorial.md) 🌟 NEW
 
 
 ## Environments
