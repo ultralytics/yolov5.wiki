@@ -1,4 +1,4 @@
-Ultralytics 2023
+© 2023 Ultralytics Inc.
 https://ultralytics.com
 
 [Docs](https://docs.ultralytics.com/)  
